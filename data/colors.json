@@ -1,0 +1,4242 @@
+[
+  {
+    "key": "red",
+    "hex": "#E61919",
+    "hue_family": "Red",
+    "tier": 1,
+    "ru": "кра́сный",
+    "ru_alt": "я́рко-кра́сный",
+    "en": "red",
+    "en_alt": "true red",
+    "en_ipa": "/rɛd/",
+    "de": "Rot",
+    "de_alt": "Signalrot",
+    "de_ipa": "/ʁoːt/",
+    "anchor": "Stop sign / ripe red apple",
+    "nuance": "Pure focal red without noticeable orange (scarlet/а́лый) or blue (crimson/мали́новый) bias.",
+    "range_hexes": [
+      "#C7040C",
+      "#E61919",
+      "#F7493D"
+    ],
+    "neighbors": [
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#E34234",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      },
+      {
+        "hex": "#FF2400",
+        "ru": "а́лый",
+        "en": "scarlet",
+        "de": "Scharlachrot"
+      },
+      {
+        "hex": "#C85A32",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      }
+    ]
+  },
+  {
+    "key": "scarlet",
+    "hex": "#FF2400",
+    "hue_family": "Red",
+    "tier": 2,
+    "ru": "а́лый",
+    "ru_alt": "о́гненно-кра́сный",
+    "en": "scarlet",
+    "en_alt": "bright orange-red",
+    "en_ipa": "/ˈskɑːrlət/",
+    "de": "Scharlachrot",
+    "de_alt": "Scharlach",
+    "de_ipa": "/ˈʃaʁlaxˌʁoːt/",
+    "anchor": "Poppy petals / Scarlet Sails (А́лые паруса́)",
+    "nuance": "Bright, vivid red leaning slightly toward orange — brighter than crimson (мали́новый) and deeper than pure orange.",
+    "range_hexes": [
+      "#DD1E00",
+      "#FF2400",
+      "#FF6750"
+    ],
+    "neighbors": [
+      {
+        "hex": "#E61919",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
+      },
+      {
+        "hex": "#E34234",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#C85A32",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      }
+    ]
+  },
+  {
+    "key": "crimson",
+    "hex": "#DC143C",
+    "hue_family": "Red",
+    "tier": 1,
+    "ru": "мали́новый",
+    "ru_alt": "багро́во-кра́сный",
+    "en": "crimson",
+    "en_alt": "deep cool red",
+    "en_ipa": "/ˈkrɪmzən/",
+    "de": "Karmesinrot",
+    "de_alt": "Karmesin, Purpurrot",
+    "de_ipa": "/kaʁmeˈziːnˌʁoːt/",
+    "anchor": "Ripe raspberries / rich velvet curtains",
+    "nuance": "Strong, slightly bluish red — cooler than scarlet (а́лый) and brighter than burgundy (бордо́вый).",
+    "range_hexes": [
+      "#BE002F",
+      "#DC143C",
+      "#ED4454"
+    ],
+    "neighbors": [
+      {
+        "hex": "#E61919",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
+      },
+      {
+        "hex": "#E34234",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      },
+      {
+        "hex": "#B8295C",
+        "ru": "я́годно-ро́зовый",
+        "en": "raspberry",
+        "de": "Himbeerrot"
+      },
+      {
+        "hex": "#FF2400",
+        "ru": "а́лый",
+        "en": "scarlet",
+        "de": "Scharlachrot"
+      },
+      {
+        "hex": "#C81D77",
+        "ru": "мадже́нта",
+        "en": "magenta",
+        "de": "Magenta"
+      }
+    ]
+  },
+  {
+    "key": "vermilion",
+    "hex": "#E34234",
+    "hue_family": "Red",
+    "tier": 2,
+    "ru": "ки́новарь",
+    "ru_alt": "кинова́рный, ора́нжево-кра́сный",
+    "en": "vermilion",
+    "en_alt": "cinnabar red",
+    "en_ipa": "/vərˈmɪljən/",
+    "de": "Zinnoberrot",
+    "de_alt": "Zinnober",
+    "de_ipa": "/tsiˈnoːbɐˌʁoːt/",
+    "anchor": "Japanese torii gates / cinnabar mineral pigment",
+    "nuance": "Classic artist pigment between scarlet and orange; warmer and softer than pure scarlet.",
+    "range_hexes": [
+      "#C53428",
+      "#E34234",
+      "#F46150"
+    ],
+    "neighbors": [
+      {
+        "hex": "#E61919",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
+      },
+      {
+        "hex": "#FF2400",
+        "ru": "а́лый",
+        "en": "scarlet",
+        "de": "Scharlachrot"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#C85A32",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      }
+    ]
+  },
+  {
+    "key": "carmine",
+    "hex": "#960018",
+    "hue_family": "Red",
+    "tier": 2,
+    "ru": "карми́нный",
+    "ru_alt": "карми́новый, багро́вый",
+    "en": "carmine",
+    "en_alt": "deep cochineal red",
+    "en_ipa": "/ˈkɑːrmaɪn/",
+    "de": "Karminrot",
+    "de_alt": "Karmin",
+    "de_ipa": "/kaʁˈmiːnˌʁoːt/",
+    "anchor": "Cochineal dye / classic red lipstick",
+    "nuance": "Darker and richer than crimson, but redder (less purple) than burgundy.",
+    "range_hexes": [
+      "#770011",
+      "#960018",
+      "#A72E30"
+    ],
+    "neighbors": [
+      {
+        "hex": "#A21433",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#800020",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      },
+      {
+        "hex": "#8D4024",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
+      },
+      {
+        "hex": "#6B1D1D",
+        "ru": "тёмно-бордо́вый",
+        "en": "maroon",
+        "de": "Kastanienrot"
+      },
+      {
+        "hex": "#A4421A",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      }
+    ]
+  },
+  {
+    "key": "burgundy",
+    "hex": "#800020",
+    "hue_family": "Red",
+    "tier": 1,
+    "ru": "бордо́вый",
+    "ru_alt": "ви́нный",
+    "en": "burgundy",
+    "en_alt": "wine red",
+    "en_ipa": "/ˈbɜːrɡəndi/",
+    "de": "Bordeauxrot",
+    "de_alt": "Weinrot, Bordeaux",
+    "de_ipa": "/bɔʁˈdoːˌʁoːt/",
+    "anchor": "Red wine from Burgundy / Bordeaux",
+    "nuance": "EN splits burgundy (purplish red) vs maroon (brownish red); RU 'бордо́вый' and DE 'Weinrot/Bordeauxrot' often span both.",
+    "range_hexes": [
+      "#620016",
+      "#800020",
+      "#912834"
+    ],
+    "neighbors": [
+      {
+        "hex": "#6B1D1D",
+        "ru": "тёмно-бордо́вый",
+        "en": "maroon",
+        "de": "Kastanienrot"
+      },
+      {
+        "hex": "#960018",
+        "ru": "карми́нный",
+        "en": "carmine",
+        "de": "Karminrot"
+      },
+      {
+        "hex": "#A21433",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#673147",
+        "ru": "сли́вовый",
+        "en": "plum",
+        "de": "Pflaume"
+      },
+      {
+        "hex": "#8D4024",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
+      }
+    ]
+  },
+  {
+    "key": "maroon",
+    "hex": "#6B1D1D",
+    "hue_family": "Red",
+    "tier": 2,
+    "ru": "тёмно-бордо́вый",
+    "ru_alt": "кашта́ново-кра́сный, бордо́во-кори́чневый",
+    "en": "maroon",
+    "en_alt": "brownish crimson",
+    "en_ipa": "/məˈruːn/",
+    "de": "Kastanienrot",
+    "de_alt": "Braunrot, Dunkelrot",
+    "de_ipa": "/kasˈtaːni̯ənˌʁoːt/",
+    "anchor": "Roasted chestnut shell (from French 'marron')",
+    "nuance": "Dark brownish red — warmer and browner than purplish burgundy (#800020).",
+    "range_hexes": [
+      "#540D10",
+      "#6B1D1D",
+      "#7C3431"
+    ],
+    "neighbors": [
+      {
+        "hex": "#800020",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      },
+      {
+        "hex": "#673147",
+        "ru": "сли́вовый",
+        "en": "plum",
+        "de": "Pflaume"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#960018",
+        "ru": "карми́нный",
+        "en": "carmine",
+        "de": "Karminrot"
+      },
+      {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
+      }
+    ]
+  },
+  {
+    "key": "cherry",
+    "hex": "#A21433",
+    "hue_family": "Red",
+    "tier": 2,
+    "ru": "вишнёвый",
+    "ru_alt": "спе́лая ви́шня",
+    "en": "cherry red",
+    "en_alt": "cerise-red, dark cherry",
+    "en_ipa": "/ˈtʃɛri rɛd/",
+    "de": "Kirschrot",
+    "de_alt": "Kirsche",
+    "de_ipa": "/ˈkɪʁʃˌʁoːt/",
+    "anchor": "Ripe dark cherries",
+    "nuance": "Between crimson and burgundy: deeper than crimson, brighter and juicier than burgundy.",
+    "range_hexes": [
+      "#870025",
+      "#A21433",
+      "#B33848"
+    ],
+    "neighbors": [
+      {
+        "hex": "#960018",
+        "ru": "карми́нный",
+        "en": "carmine",
+        "de": "Karminrot"
+      },
+      {
+        "hex": "#B8295C",
+        "ru": "я́годно-ро́зовый",
+        "en": "raspberry",
+        "de": "Himbeerrot"
+      },
+      {
+        "hex": "#8D4024",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
+      },
+      {
+        "hex": "#800020",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      },
+      {
+        "hex": "#A4421A",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      }
+    ]
+  },
+  {
+    "key": "coral",
+    "hex": "#FF7868",
+    "hue_family": "Red",
+    "tier": 1,
+    "ru": "кора́лловый",
+    "ru_alt": "ро́зово-ора́нжевый",
+    "en": "coral",
+    "en_alt": "coral red",
+    "en_ipa": "/ˈkɔːrəl/",
+    "de": "Korallenrot",
+    "de_alt": "Koralle, Korallenfarben",
+    "de_ipa": "/koˈʁalənˌʁoːt/",
+    "anchor": "Warm sea reef coral",
+    "nuance": "Vibrant pinkish-orange-red — more saturated and redder than salmon (лососёвый).",
+    "range_hexes": [
+      "#E2695A",
+      "#FF7868",
+      "#FF9D90"
+    ],
+    "neighbors": [
+      {
+        "hex": "#FA9686",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
+      },
+      {
+        "hex": "#F57C00",
+        "ru": "ора́нжевый",
+        "en": "orange",
+        "de": "Orange"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
+        "hex": "#E68A00",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
+      },
+      {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      }
+    ]
+  },
+  {
+    "key": "terracotta",
+    "hex": "#C85A32",
+    "hue_family": "Red",
+    "tier": 2,
+    "ru": "террако́товый",
+    "ru_alt": "гли́няный, кирпи́чно-ора́нжевый",
+    "en": "terracotta",
+    "en_alt": "baked clay",
+    "en_ipa": "/ˌtɛrəˈkɒtə/",
+    "de": "Terrakotta",
+    "de_alt": "Terrakottafarben, Ziegelrot",
+    "de_ipa": "/tɛʁaˈkɔta/",
+    "anchor": "Unglazed clay flowerpots & Mediterranean roof tiles",
+    "nuance": "Earthy orange-red-brown — brighter and more clay-orange than rust (ржа́вый).",
+    "range_hexes": [
+      "#AD4B26",
+      "#C85A32",
+      "#D9724E"
+    ],
+    "neighbors": [
+      {
+        "hex": "#B86234",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
+        "hex": "#E34234",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      },
+      {
+        "hex": "#E61919",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
+      },
+      {
+        "hex": "#A4421A",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      }
+    ]
+  },
+  {
+    "key": "pink",
+    "hex": "#F49AC2",
+    "hue_family": "Pink",
+    "tier": 1,
+    "ru": "ро́зовый",
+    "ru_alt": "не́жно-ро́зовый",
+    "en": "pink",
+    "en_alt": "pastel pink",
+    "en_ipa": "/pɪŋk/",
+    "de": "Rosa",
+    "de_alt": "Hellrosa",
+    "de_ipa": "/ˈʁoːza/",
+    "anchor": "Cotton candy / pink sakura blossom",
+    "nuance": "False friend: DE 'Rosa' = soft/everyday pink, whereas DE 'Pink' specifically means bright/hot pink (я́рко-ро́зовый)!",
+    "range_hexes": [
+      "#DA89AD",
+      "#F49AC2",
+      "#FFB6D5"
+    ],
+    "neighbors": [
+      {
+        "hex": "#C8A2C8",
+        "ru": "сире́невый",
+        "en": "lilac",
+        "de": "Flieder"
+      },
+      {
+        "hex": "#FA9686",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      },
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
+        "hex": "#FF7868",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      }
+    ]
+  },
+  {
+    "key": "rose",
+    "hex": "#E35D7A",
+    "hue_family": "Pink",
+    "tier": 2,
+    "ru": "ро́зово-кра́сный",
+    "ru_alt": "цвет ро́зы, ро́зовый",
+    "en": "rose",
+    "en_alt": "rose pink",
+    "en_ipa": "/roʊz/",
+    "de": "Rosé",
+    "de_alt": "Rosenrot",
+    "de_ipa": "/ʁoˈzeː/",
+    "anchor": "Garden pink-red rose petals",
+    "nuance": "Halfway between red and magenta — deeper and more saturated than pastel pink.",
+    "range_hexes": [
+      "#C74E69",
+      "#E35D7A",
+      "#F4778F"
+    ],
+    "neighbors": [
+      {
+        "hex": "#E34234",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      },
+      {
+        "hex": "#FF7868",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
+        "hex": "#C85A32",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      }
+    ]
+  },
+  {
+    "key": "salmon",
+    "hex": "#FA9686",
+    "hue_family": "Pink",
+    "tier": 2,
+    "ru": "лососёвый",
+    "ru_alt": "ро́зово-пе́рсиковый",
+    "en": "salmon",
+    "en_alt": "salmon pink",
+    "en_ipa": "/ˈsæmən/",
+    "de": "Lachsfarben",
+    "de_alt": "Lachs, Lachsrosa",
+    "de_ipa": "/ˈlaksˌfaʁbən/",
+    "anchor": "Fresh Atlantic salmon fillet",
+    "nuance": "Soft pinkish-orange — lighter and pinker than coral (кора́лловый), warmer than blush.",
+    "range_hexes": [
+      "#DF8576",
+      "#FA9686",
+      "#FFB4A8"
+    ],
+    "neighbors": [
+      {
+        "hex": "#FF7868",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      },
+      {
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
+      },
+      {
+        "hex": "#FF9505",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      }
+    ]
+  },
+  {
+    "key": "blush",
+    "hex": "#F2C6C2",
+    "hue_family": "Pink",
+    "tier": 2,
+    "ru": "пу́дровый",
+    "ru_alt": "бле́дно-ро́зовый, румя́ный",
+    "en": "blush",
+    "en_alt": "blush pink, powder pink",
+    "en_ipa": "/blʌʃ/",
+    "de": "Zartrosa",
+    "de_alt": "Puderrosa, Rosé",
+    "de_ipa": "/ˈtsaːɐ̯tˌʁoːza/",
+    "anchor": "Cosmetic face powder / faint cheek blush",
+    "nuance": "Very pale, warm, slightly muted pink — lighter than dusty rose (пы́льно-ро́зовый).",
+    "range_hexes": [
+      "#DAB2AF",
+      "#F2C6C2",
+      "#FFDFDC"
+    ],
+    "neighbors": [
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
+      }
+    ]
+  },
+  {
+    "key": "fuchsia",
+    "hex": "#FF00AA",
+    "hue_family": "Pink",
+    "tier": 1,
+    "ru": "фу́ксия",
+    "ru_alt": "я́рко-ро́зовый",
+    "en": "fuchsia",
+    "en_alt": "hot pink",
+    "en_ipa": "/ˈfjuːʃə/",
+    "de": "Fuchsia",
+    "de_alt": "Pink, Knallpink",
+    "de_ipa": "/ˈfʊksi̯a/",
+    "anchor": "Fuchsia flower petals",
+    "nuance": "Electric pink-purple; in DE everyday speech, 'Pink' alone means this vivid shade (not pale Rosa).",
+    "range_hexes": [
+      "#DE0094",
+      "#FF00AA",
+      "#FF64B9"
+    ],
+    "neighbors": [
+      {
+        "hex": "#C81D77",
+        "ru": "мадже́нта",
+        "en": "magenta",
+        "de": "Magenta"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#B8295C",
+        "ru": "я́годно-ро́зовый",
+        "en": "raspberry",
+        "de": "Himbeerrot"
+      },
+      {
+        "hex": "#E34234",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      }
+    ]
+  },
+  {
+    "key": "magenta",
+    "hex": "#C81D77",
+    "hue_family": "Pink",
+    "tier": 2,
+    "ru": "мадже́нта",
+    "ru_alt": "пурпу́рный",
+    "en": "magenta",
+    "en_alt": "purplish red",
+    "en_ipa": "/məˈdʒɛntə/",
+    "de": "Magenta",
+    "de_alt": "Magentarot, Purpur",
+    "de_ipa": "/maˈɡɛnta/",
+    "anchor": "CMYK printer ink / Telekom brand color",
+    "nuance": "False friend: RU 'пурпу́рный' maps closer to deep crimson-magenta than broad EN 'purple' (фиоле́товый).",
+    "range_hexes": [
+      "#AC0B64",
+      "#C81D77",
+      "#D9448A"
+    ],
+    "neighbors": [
+      {
+        "hex": "#B8295C",
+        "ru": "я́годно-ро́зовый",
+        "en": "raspberry",
+        "de": "Himbeerrot"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
+        "hex": "#A21433",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#FF00AA",
+        "ru": "фу́ксия",
+        "en": "fuchsia",
+        "de": "Fuchsia"
+      }
+    ]
+  },
+  {
+    "key": "dusty-rose",
+    "hex": "#C08081",
+    "hue_family": "Pink",
+    "tier": 2,
+    "ru": "пы́льная ро́за",
+    "ru_alt": "пы́льно-ро́зовый, пе́пельно-ро́зовый",
+    "en": "dusty rose",
+    "en_alt": "old rose, antique rose",
+    "en_ipa": "/ˈdʌsti roʊz/",
+    "de": "Altrosa",
+    "de_alt": "Puderrosa",
+    "de_ipa": "/ˈaltˌʁoːza/",
+    "anchor": "Dried rose petals / vintage silk",
+    "nuance": "Muted, grayed-down pink — very common in fashion/interiors (DE 'Altrosa' = literally 'old rose').",
+    "range_hexes": [
+      "#A86E6F",
+      "#C08081",
+      "#D29696"
+    ],
+    "neighbors": [
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      }
+    ]
+  },
+  {
+    "key": "raspberry",
+    "hex": "#B8295C",
+    "hue_family": "Pink",
+    "tier": 2,
+    "ru": "я́годно-ро́зовый",
+    "ru_alt": "мали́ново-ро́зовый",
+    "en": "raspberry",
+    "en_alt": "berry pink",
+    "en_ipa": "/ˈræzbɛri/",
+    "de": "Himbeerrot",
+    "de_alt": "Beerenrot, Himbeere",
+    "de_ipa": "/ˈhɪmbeːɐ̯ˌʁoːt/",
+    "anchor": "Crushed fresh raspberries",
+    "nuance": "Darker and more berry-pink than crimson, less neon than fuchsia.",
+    "range_hexes": [
+      "#9D1A4B",
+      "#B8295C",
+      "#C94870"
+    ],
+    "neighbors": [
+      {
+        "hex": "#C81D77",
+        "ru": "мадже́нта",
+        "en": "magenta",
+        "de": "Magenta"
+      },
+      {
+        "hex": "#A21433",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#A4421A",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      },
+      {
+        "hex": "#E61919",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
+      }
+    ]
+  },
+  {
+    "key": "orange",
+    "hex": "#F57C00",
+    "hue_family": "Orange",
+    "tier": 1,
+    "ru": "ора́нжевый",
+    "ru_alt": "апельси́новый",
+    "en": "orange",
+    "en_alt": "bright orange",
+    "en_ipa": "/ˈɔːrɪndʒ/",
+    "de": "Orange",
+    "de_alt": "Orangenfarben",
+    "de_ipa": "/oˈʁɑ̃ːʒ/",
+    "anchor": "Ripe orange peel / safety vest",
+    "nuance": "Pure focal orange; DE 'Orange' uses the French nasal vowel /oˈʁɑ̃ːʒ/.",
+    "range_hexes": [
+      "#D86C00",
+      "#F57C00",
+      "#FF9952"
+    ],
+    "neighbors": [
+      {
+        "hex": "#E68A00",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
+      },
+      {
+        "hex": "#FF9505",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
+      },
+      {
+        "hex": "#FF7868",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      },
+      {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      }
+    ]
+  },
+  {
+    "key": "tangerine",
+    "hex": "#FF9505",
+    "hue_family": "Orange",
+    "tier": 2,
+    "ru": "мандари́новый",
+    "ru_alt": "я́рко-ора́нжевый",
+    "en": "tangerine",
+    "en_alt": "mandarin orange",
+    "en_ipa": "/ˌtændʒəˈriːn/",
+    "de": "Mandarine",
+    "de_alt": "Mandarinenorange",
+    "de_ipa": "/mandaˈʁiːnə/",
+    "anchor": "Bright tangerine citrus skin",
+    "nuance": "Brighter and yellower than pure orange; more vivid than amber.",
+    "range_hexes": [
+      "#E38400",
+      "#FF9505",
+      "#FFB672"
+    ],
+    "neighbors": [
+      {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      },
+      {
+        "hex": "#E68A00",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
+      },
+      {
+        "hex": "#F57C00",
+        "ru": "ора́нжевый",
+        "en": "orange",
+        "de": "Orange"
+      },
+      {
+        "hex": "#FA9686",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
+      },
+      {
+        "hex": "#E8BE2E",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      }
+    ]
+  },
+  {
+    "key": "amber",
+    "hex": "#E68A00",
+    "hue_family": "Orange",
+    "tier": 2,
+    "ru": "янта́рный",
+    "ru_alt": "медо́вый",
+    "en": "amber",
+    "en_alt": "golden orange",
+    "en_ipa": "/ˈæmbər/",
+    "de": "Bernsteinfarben",
+    "de_alt": "Bernstein, Honiggelb",
+    "de_ipa": "/ˈbɛʁnʃtaɪ̯nˌfaʁbən/",
+    "anchor": "Baltic amber resin / dark wildflower honey",
+    "nuance": "Rich warm yellow-orange — deeper than gold, warmer and clearer than mustard.",
+    "range_hexes": [
+      "#CB7900",
+      "#E68A00",
+      "#F7A142"
+    ],
+    "neighbors": [
+      {
+        "hex": "#F57C00",
+        "ru": "ора́нжевый",
+        "en": "orange",
+        "de": "Orange"
+      },
+      {
+        "hex": "#FF9505",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
+      },
+      {
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      },
+      {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      }
+    ]
+  },
+  {
+    "key": "apricot",
+    "hex": "#F4A460",
+    "hue_family": "Orange",
+    "tier": 2,
+    "ru": "абрико́совый",
+    "ru_alt": "рыжева́то-пе́рсиковый",
+    "en": "apricot",
+    "en_alt": "sandy orange",
+    "en_ipa": "/ˈeɪprɪkɒt/",
+    "de": "Aprikose",
+    "de_alt": "Apricot",
+    "de_ipa": "/apʁiˈkoːzə/",
+    "anchor": "Ripe apricot skin",
+    "nuance": "Soft light orange — more orange and saturated than pale peach (пе́рсиковый).",
+    "range_hexes": [
+      "#DA9254",
+      "#F4A460",
+      "#FFBE89"
+    ],
+    "neighbors": [
+      {
+        "hex": "#FF9505",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
+      },
+      {
+        "hex": "#FA9686",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
+      },
+      {
+        "hex": "#E68A00",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
+        "hex": "#E8BE2E",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      }
+    ]
+  },
+  {
+    "key": "peach",
+    "hex": "#FFCBA4",
+    "hue_family": "Orange",
+    "tier": 1,
+    "ru": "пе́рсиковый",
+    "ru_alt": "не́жно-ора́нжевый",
+    "en": "peach",
+    "en_alt": "light peach",
+    "en_ipa": "/piːtʃ/",
+    "de": "Pfirsichfarben",
+    "de_alt": "Pfirsich",
+    "de_ipa": "/ˈpfɪʁzɪçˌfaʁbən/",
+    "anchor": "Pale interior flesh of a ripe peach",
+    "nuance": "Pastel warm orange-pink — noticeably paler than apricot and less pink than salmon.",
+    "range_hexes": [
+      "#E6B794",
+      "#FFCBA4",
+      "#FFE7D6"
+    ],
+    "neighbors": [
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      }
+    ]
+  },
+  {
+    "key": "rust",
+    "hex": "#A4421A",
+    "hue_family": "Orange",
+    "tier": 2,
+    "ru": "ржа́вый",
+    "ru_alt": "ры́же-кори́чневый",
+    "en": "rust",
+    "en_alt": "rust red, burnt orange",
+    "en_ipa": "/rʌst/",
+    "de": "Rostrot",
+    "de_alt": "Rostbraun, Rostfarben",
+    "de_ipa": "/ˈʁɔstˌʁoːt/",
+    "anchor": "Oxidized iron / autumn oak leaves",
+    "nuance": "Darker and browner than terracotta; warmer and more orange than maroon.",
+    "range_hexes": [
+      "#8A330C",
+      "#A4421A",
+      "#B55A38"
+    ],
+    "neighbors": [
+      {
+        "hex": "#8D4024",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
+      },
+      {
+        "hex": "#7B4B2A",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
+      },
+      {
+        "hex": "#A21433",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#B86234",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
+        "hex": "#C85A32",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      }
+    ]
+  },
+  {
+    "key": "copper",
+    "hex": "#B86234",
+    "hue_family": "Orange",
+    "tier": 2,
+    "ru": "ме́дный",
+    "ru_alt": "ры́же-бро́нзовый",
+    "en": "copper",
+    "en_alt": "copper brown",
+    "en_ipa": "/ˈkɒpər/",
+    "de": "Kupferfarben",
+    "de_alt": "Kupfer, Kupferbraun",
+    "de_ipa": "/ˈkʊpfɐˌfaʁbən/",
+    "anchor": "Polished copper cookware / 1-cent euro coin",
+    "nuance": "Warm reddish-golden brown — lighter and more golden than rust, redder than ochre.",
+    "range_hexes": [
+      "#9F5228",
+      "#B86234",
+      "#C9784F"
+    ],
+    "neighbors": [
+      {
+        "hex": "#C85A32",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
+        "hex": "#A4421A",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      },
+      {
+        "hex": "#8A7262",
+        "ru": "та́уп",
+        "en": "taupe",
+        "de": "Taupe"
+      },
+      {
+        "hex": "#E34234",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      }
+    ]
+  },
+  {
+    "key": "yellow",
+    "hex": "#FFD600",
+    "hue_family": "Yellow",
+    "tier": 1,
+    "ru": "жёлтый",
+    "ru_alt": "со́лнечно-жёлтый",
+    "en": "yellow",
+    "en_alt": "sunflower yellow",
+    "en_ipa": "/ˈjɛloʊ/",
+    "de": "Gelb",
+    "de_alt": "Sonnengelb",
+    "de_ipa": "/ɡɛlp/",
+    "anchor": "Sunflower petals / German Post mailbox",
+    "nuance": "Pure bright focal yellow — warmer than greenish lemon, brighter than gold.",
+    "range_hexes": [
+      "#E6C109",
+      "#FFD600",
+      "#FFEFB2"
+    ],
+    "neighbors": [
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#FFF44F",
+        "ru": "лимо́нный",
+        "en": "lemon",
+        "de": "Zitronengelb"
+      },
+      {
+        "hex": "#E8BE2E",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#BFFF00",
+        "ru": "шартрёз",
+        "en": "chartreuse",
+        "de": "Chartreuse"
+      }
+    ]
+  },
+  {
+    "key": "lemon",
+    "hex": "#FFF44F",
+    "hue_family": "Yellow",
+    "tier": 2,
+    "ru": "лимо́нный",
+    "ru_alt": "я́рко-жёлтый",
+    "en": "lemon",
+    "en_alt": "lemon yellow",
+    "en_ipa": "/ˈlɛmən/",
+    "de": "Zitronengelb",
+    "de_alt": "Zitrone",
+    "de_ipa": "/tsiˈtʁoːnənˌɡɛlp/",
+    "anchor": "Fresh lemon zest",
+    "nuance": "Cool, crisp, slightly greenish bright yellow — lighter and cooler than sunflower yellow.",
+    "range_hexes": [
+      "#E8DE4A",
+      "#FFF44F",
+      "#FFFFEF"
+    ],
+    "neighbors": [
+      {
+        "hex": "#FFD600",
+        "ru": "жёлтый",
+        "en": "yellow",
+        "de": "Gelb"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#BFFF00",
+        "ru": "шартрёз",
+        "en": "chartreuse",
+        "de": "Chartreuse"
+      },
+      {
+        "hex": "#FFFDD0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
+      },
+      {
+        "hex": "#E8BE2E",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      }
+    ]
+  },
+  {
+    "key": "gold",
+    "hex": "#E8BE2E",
+    "hue_family": "Yellow",
+    "tier": 1,
+    "ru": "золото́й",
+    "ru_alt": "золоти́стый",
+    "en": "gold",
+    "en_alt": "golden yellow",
+    "en_ipa": "/ɡoʊld/",
+    "de": "Gold",
+    "de_alt": "Goldfarben, Goldgelb",
+    "de_ipa": "/ɡɔlt/",
+    "anchor": "Gold wedding ring / gilded frame",
+    "nuance": "Warm, rich medium yellow — brighter than ochre, yellower than amber.",
+    "range_hexes": [
+      "#D0AA28",
+      "#E8BE2E",
+      "#FBD45C"
+    ],
+    "neighbors": [
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#FFD600",
+        "ru": "жёлтый",
+        "en": "yellow",
+        "de": "Gelb"
+      },
+      {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      },
+      {
+        "hex": "#FF9505",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      }
+    ]
+  },
+  {
+    "key": "mustard",
+    "hex": "#A8891D",
+    "hue_family": "Yellow",
+    "tier": 1,
+    "ru": "горчи́чный",
+    "ru_alt": "тёмно-жёлтый",
+    "en": "mustard",
+    "en_alt": "mustard yellow",
+    "en_ipa": "/ˈmʌstərd/",
+    "de": "Senfgelb",
+    "de_alt": "Senf",
+    "de_ipa": "/ˈzɛnfˌɡɛlp/",
+    "anchor": "Dijon / Bavarian mustard",
+    "nuance": "Muted, slightly earthy/greenish dark yellow — less orange-brown than ochre, less shiny than gold.",
+    "range_hexes": [
+      "#927611",
+      "#A8891D",
+      "#BA9E45"
+    ],
+    "neighbors": [
+      {
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
+        "hex": "#E68A00",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
+      },
+      {
+        "hex": "#6B7B2B",
+        "ru": "оли́вковый",
+        "en": "olive",
+        "de": "Olivgrün"
+      }
+    ]
+  },
+  {
+    "key": "ochre",
+    "hex": "#C48B3B",
+    "hue_family": "Yellow",
+    "tier": 2,
+    "ru": "о́хра",
+    "ru_alt": "о́христый, охря́ный",
+    "en": "ochre",
+    "en_alt": "yellow ochre",
+    "en_ipa": "/ˈoʊkər/",
+    "de": "Ocker",
+    "de_alt": "Ockergelb, Ockerfarben",
+    "de_ipa": "/ˈɔkɐ/",
+    "anchor": "Natural iron-oxide earth pigment / St. Petersburg palace facades",
+    "nuance": "Warm brownish-golden yellow — more orange-brown than mustard (горчи́чный).",
+    "range_hexes": [
+      "#AC7930",
+      "#C48B3B",
+      "#D6A15A"
+    ],
+    "neighbors": [
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
+      },
+      {
+        "hex": "#E68A00",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#F57C00",
+        "ru": "ора́нжевый",
+        "en": "orange",
+        "de": "Orange"
+      }
+    ]
+  },
+  {
+    "key": "straw",
+    "hex": "#E4D96F",
+    "hue_family": "Yellow",
+    "tier": 2,
+    "ru": "соло́менный",
+    "ru_alt": "бле́дно-жёлтый, пшени́чный",
+    "en": "straw",
+    "en_alt": "flax, wheat yellow",
+    "en_ipa": "/strɔː/",
+    "de": "Strohgelb",
+    "de_alt": "Flachs, Weizengelb",
+    "de_ipa": "/ˈʃtʁoːˌɡɛlp/",
+    "anchor": "Dry wheat straw / summer hat",
+    "nuance": "Soft desaturated pale yellow — warmer than cream, softer than lemon.",
+    "range_hexes": [
+      "#CEC464",
+      "#E4D96F",
+      "#F8EE8E"
+    ],
+    "neighbors": [
+      {
+        "hex": "#FFD600",
+        "ru": "жёлтый",
+        "en": "yellow",
+        "de": "Gelb"
+      },
+      {
+        "hex": "#E8BE2E",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
+        "hex": "#FFF44F",
+        "ru": "лимо́нный",
+        "en": "lemon",
+        "de": "Zitronengelb"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      }
+    ]
+  },
+  {
+    "key": "cream",
+    "hex": "#FFFDD0",
+    "hue_family": "Yellow",
+    "tier": 2,
+    "ru": "кре́мовый",
+    "ru_alt": "моло́чный, сли́вочный",
+    "en": "cream",
+    "en_alt": "off-white yellow",
+    "en_ipa": "/kriːm/",
+    "de": "Creme",
+    "de_alt": "Cremefarben, Cremeweiß",
+    "de_ipa": "/kʁeːm/",
+    "anchor": "Heavy whipping cream / vanilla custard",
+    "nuance": "Distinctly pale yellow-white — noticeably yellower than ivory (слоно́вая кость).",
+    "range_hexes": [
+      "#E9E7BE",
+      "#FFFDD0",
+      "#FFFFF0"
+    ],
+    "neighbors": [
+      {
+        "hex": "#F8F4E3",
+        "ru": "слоно́вая кость",
+        "en": "ivory",
+        "de": "Elfenbein"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#FFF44F",
+        "ru": "лимо́нный",
+        "en": "lemon",
+        "de": "Zitronengelb"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      }
+    ]
+  },
+  {
+    "key": "chartreuse",
+    "hex": "#BFFF00",
+    "hue_family": "Yellow",
+    "tier": 2,
+    "ru": "шартрёз",
+    "ru_alt": "жёлто-зелёный, кисло́тно-сала́товый",
+    "en": "chartreuse",
+    "en_alt": "yellow-green",
+    "en_ipa": "/ʃɑːrˈtruːz/",
+    "de": "Chartreuse",
+    "de_alt": "Gelbgrün, Lindgrün",
+    "de_ipa": "/ʃaʁˈtʁøːzə/",
+    "anchor": "French Chartreuse herbal liqueur / tennis ball",
+    "nuance": "Electric 50/50 yellow-green — yellower than lime (ла́ймовый / сала́товый).",
+    "range_hexes": [
+      "#ADE70F",
+      "#BFFF00",
+      "#F6FFEA"
+    ],
+    "neighbors": [
+      {
+        "hex": "#FFF44F",
+        "ru": "лимо́нный",
+        "en": "lemon",
+        "de": "Zitronengelb"
+      },
+      {
+        "hex": "#FFD600",
+        "ru": "жёлтый",
+        "en": "yellow",
+        "de": "Gelb"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#84CC16",
+        "ru": "сала́товый",
+        "en": "lime green",
+        "de": "Limettengrün"
+      },
+      {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      }
+    ]
+  },
+  {
+    "key": "green",
+    "hex": "#2E9E44",
+    "hue_family": "Green",
+    "tier": 1,
+    "ru": "зелёный",
+    "ru_alt": "травяно́й зелёный",
+    "en": "green",
+    "en_alt": "grass green",
+    "en_ipa": "/ɡriːn/",
+    "de": "Grün",
+    "de_alt": "Grasgrün",
+    "de_ipa": "/ɡʁyːn/",
+    "anchor": "Fresh summer grass / traffic light go",
+    "nuance": "Pure focal green — neither bluish (emerald) nor yellowish (lime).",
+    "range_hexes": [
+      "#228837",
+      "#2E9E44",
+      "#51B15E"
+    ],
+    "neighbors": [
+      {
+        "hex": "#00A86B",
+        "ru": "изумру́дный",
+        "en": "emerald",
+        "de": "Smaragdgrün"
+      },
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
+        "hex": "#4E9A84",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#6B7B2B",
+        "ru": "оли́вковый",
+        "en": "olive",
+        "de": "Olivgrün"
+      },
+      {
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
+      }
+    ]
+  },
+  {
+    "key": "lime",
+    "hex": "#84CC16",
+    "hue_family": "Green",
+    "tier": 1,
+    "ru": "сала́товый",
+    "ru_alt": "ла́ймовый, я́рко-зелёный",
+    "en": "lime green",
+    "en_alt": "lime",
+    "en_ipa": "/laɪm ɡriːn/",
+    "de": "Limettengrün",
+    "de_alt": "Apfelgrün, Maigrün",
+    "de_ipa": "/liˈmɛtənˌɡʁyːn/",
+    "anchor": "Fresh lime peel / crisp green lettuce (RU 'сала́т')",
+    "nuance": "RU 'сала́товый' is a super-common everyday color term for bright yellow-green (from lettuce, not lime).",
+    "range_hexes": [
+      "#74B50F",
+      "#84CC16",
+      "#9CE04E"
+    ],
+    "neighbors": [
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
+      },
+      {
+        "hex": "#E8BE2E",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
+      },
+      {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      }
+    ]
+  },
+  {
+    "key": "emerald",
+    "hex": "#00A86B",
+    "hue_family": "Green",
+    "tier": 1,
+    "ru": "изумру́дный",
+    "ru_alt": "изумру́дно-зелёный",
+    "en": "emerald",
+    "en_alt": "emerald green",
+    "en_ipa": "/ˈɛmərəld/",
+    "de": "Smaragdgrün",
+    "de_alt": "Smaragd",
+    "de_ipa": "/smaˈʁaktˌɡʁyːn/",
+    "anchor": "Cut emerald gemstone",
+    "nuance": "Vivid, jewel-like slightly bluish green — brighter and greener than teal, richer than jade.",
+    "range_hexes": [
+      "#00915C",
+      "#00A86B",
+      "#43BB81"
+    ],
+    "neighbors": [
+      {
+        "hex": "#2E9E44",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      },
+      {
+        "hex": "#4E9A84",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
+        "hex": "#6B7B2B",
+        "ru": "оли́вковый",
+        "en": "olive",
+        "de": "Olivgrün"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
+      }
+    ]
+  },
+  {
+    "key": "olive",
+    "hex": "#6B7B2B",
+    "hue_family": "Green",
+    "tier": 1,
+    "ru": "оли́вковый",
+    "ru_alt": "оли́вково-зелёный",
+    "en": "olive",
+    "en_alt": "olive green",
+    "en_ipa": "/ˈɒlɪv/",
+    "de": "Olivgrün",
+    "de_alt": "Oliv",
+    "de_ipa": "/oˈliːfˌɡʁyːn/",
+    "anchor": "Green Mediterranean olives",
+    "nuance": "Dark yellowish-green — greener than khaki (ха́ки), warmer and more yellow than moss green.",
+    "range_hexes": [
+      "#59671F",
+      "#6B7B2B",
+      "#7E8E47"
+    ],
+    "neighbors": [
+      {
+        "hex": "#556B2F",
+        "ru": "боло́тный",
+        "en": "moss green",
+        "de": "Moosgrün"
+      },
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
+        "hex": "#8A7262",
+        "ru": "та́уп",
+        "en": "taupe",
+        "de": "Taupe"
+      },
+      {
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
+      },
+      {
+        "hex": "#2E9E44",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      }
+    ]
+  },
+  {
+    "key": "sage",
+    "hex": "#9CAF88",
+    "hue_family": "Green",
+    "tier": 2,
+    "ru": "шалфе́йный",
+    "ru_alt": "се́ро-зелёный",
+    "en": "sage",
+    "en_alt": "sage green",
+    "en_ipa": "/seɪdʒ/",
+    "de": "Salbeigrün",
+    "de_alt": "Salbei",
+    "de_ipa": "/ˈzalbaɪ̯ˌɡʁyːn/",
+    "anchor": "Silvery-green culinary sage leaves",
+    "nuance": "Soft, muted gray-green — warmer and grayer than mint, lighter and calmer than olive.",
+    "range_hexes": [
+      "#899A77",
+      "#9CAF88",
+      "#B1C39F"
+    ],
+    "neighbors": [
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      }
+    ]
+  },
+  {
+    "key": "mint",
+    "hex": "#98E8B5",
+    "hue_family": "Green",
+    "tier": 1,
+    "ru": "мя́тный",
+    "ru_alt": "не́жно-мя́тный",
+    "en": "mint",
+    "en_alt": "mint green",
+    "en_ipa": "/mɪnt/",
+    "de": "Mintgrün",
+    "de_alt": "Mint, Minzgrün",
+    "de_ipa": "/ˈmɪntˌɡʁyːn/",
+    "anchor": "Peppermint ice cream / pastel mint tile",
+    "nuance": "Fresh, cool pastel blue-green — brighter and cooler than sage, greener than aquamarine.",
+    "range_hexes": [
+      "#89D1A3",
+      "#98E8B5",
+      "#B3FCCC"
+    ],
+    "neighbors": [
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#40E0D0",
+        "ru": "бирюзо́вый",
+        "en": "turquoise",
+        "de": "Türkis"
+      },
+      {
+        "hex": "#7AE8F0",
+        "ru": "аквамари́новый",
+        "en": "aquamarine",
+        "de": "Aquamarin"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
+      }
+    ]
+  },
+  {
+    "key": "forest-green",
+    "hex": "#226B3A",
+    "hue_family": "Green",
+    "tier": 2,
+    "ru": "лесно́й зелёный",
+    "ru_alt": "тёмно-зелёный",
+    "en": "forest green",
+    "en_alt": "deep leaf green",
+    "en_ipa": "/ˈfɔːrɪst ɡriːn/",
+    "de": "Waldgrün",
+    "de_alt": "Jägergrün",
+    "de_ipa": "/ˈvaltˌɡʁyːn/",
+    "anchor": "Dense deciduous forest canopy",
+    "nuance": "Deep rich green — warmer and slightly brighter than bluish pine green (хво́йный / Tannengrün).",
+    "range_hexes": [
+      "#13572C",
+      "#226B3A",
+      "#3D7D4F"
+    ],
+    "neighbors": [
+      {
+        "hex": "#556B2F",
+        "ru": "боло́тный",
+        "en": "moss green",
+        "de": "Moosgrün"
+      },
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
+        "hex": "#6B7B2B",
+        "ru": "оли́вковый",
+        "en": "olive",
+        "de": "Olivgrün"
+      },
+      {
+        "hex": "#1B4D3E",
+        "ru": "хво́йный",
+        "en": "pine green",
+        "de": "Tannengrün"
+      },
+      {
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      }
+    ]
+  },
+  {
+    "key": "pine-green",
+    "hex": "#1B4D3E",
+    "hue_family": "Green",
+    "tier": 2,
+    "ru": "хво́йный",
+    "ru_alt": "ело́вый, тёмно-зелёный",
+    "en": "pine green",
+    "en_alt": "spruce green, fir green",
+    "en_ipa": "/paɪn ɡriːn/",
+    "de": "Tannengrün",
+    "de_alt": "Fichtengrün",
+    "de_ipa": "/ˈtanənˌɡʁyːn/",
+    "anchor": "Winter fir & pine needles",
+    "nuance": "Very dark, cool blue-toned green — darker than teal and cooler than forest green.",
+    "range_hexes": [
+      "#0C3B2E",
+      "#1B4D3E",
+      "#325E50"
+    ],
+    "neighbors": [
+      {
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
+      },
+      {
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#556B2F",
+        "ru": "боло́тный",
+        "en": "moss green",
+        "de": "Moosgrün"
+      },
+      {
+        "hex": "#1B2A59",
+        "ru": "тёмно-си́ний",
+        "en": "navy blue",
+        "de": "Marineblau"
+      }
+    ]
+  },
+  {
+    "key": "moss-green",
+    "hex": "#556B2F",
+    "hue_family": "Green",
+    "tier": 2,
+    "ru": "боло́тный",
+    "ru_alt": "мши́стый, цвет мха",
+    "en": "moss green",
+    "en_alt": "dark olive-moss",
+    "en_ipa": "/mɒs ɡriːn/",
+    "de": "Moosgrün",
+    "de_alt": "Moos",
+    "de_ipa": "/ˈmoːsˌɡʁyːn/",
+    "anchor": "Damp forest moss on tree bark",
+    "nuance": "Dark earthy green — darker and more muted than olive (оли́вковый).",
+    "range_hexes": [
+      "#445822",
+      "#556B2F",
+      "#687D47"
+    ],
+    "neighbors": [
+      {
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
+      },
+      {
+        "hex": "#6B7B2B",
+        "ru": "оли́вковый",
+        "en": "olive",
+        "de": "Olivgrün"
+      },
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
+        "hex": "#7B4B2A",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
+      },
+      {
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      }
+    ]
+  },
+  {
+    "key": "khaki",
+    "hex": "#A69B6A",
+    "hue_family": "Green",
+    "tier": 1,
+    "ru": "ха́ки",
+    "ru_alt": "защи́тный, пы́льно-оли́вковый",
+    "en": "khaki",
+    "en_alt": "dusty tan-olive",
+    "en_ipa": "/ˈkɑːki/",
+    "de": "Khaki",
+    "de_alt": "Kaki, Schlammgrün",
+    "de_ipa": "/ˈkaːki/",
+    "anchor": "Field uniform canvas / khaki chinos",
+    "nuance": "Subtle trap: in US EN 'khaki' often means light tan trousers, while in RU ('ха́ки') and DE ('Khaki') it leans noticeably more olive-green.",
+    "range_hexes": [
+      "#91875B",
+      "#A69B6A",
+      "#B9AF82"
+    ],
+    "neighbors": [
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
+      },
+      {
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      },
+      {
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      }
+    ]
+  },
+  {
+    "key": "jade",
+    "hex": "#4E9A84",
+    "hue_family": "Green",
+    "tier": 2,
+    "ru": "нефри́товый",
+    "ru_alt": "жадеи́товый",
+    "en": "jade",
+    "en_alt": "jade green",
+    "en_ipa": "/dʒeɪd/",
+    "de": "Jadegrün",
+    "de_alt": "Jade",
+    "de_ipa": "/ˈjaːdəˌɡʁyːn/",
+    "anchor": "Polished green jade stone",
+    "nuance": "Slightly softer and milky-cool compared to vivid emerald (изумру́дный).",
+    "range_hexes": [
+      "#408571",
+      "#4E9A84",
+      "#69AD98"
+    ],
+    "neighbors": [
+      {
+        "hex": "#00A86B",
+        "ru": "изумру́дный",
+        "en": "emerald",
+        "de": "Smaragdgrün"
+      },
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
+        "hex": "#808080",
+        "ru": "се́рый",
+        "en": "gray",
+        "de": "Grau"
+      },
+      {
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      },
+      {
+        "hex": "#2E9E44",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      }
+    ]
+  },
+  {
+    "key": "pistachio",
+    "hex": "#93C572",
+    "hue_family": "Green",
+    "tier": 2,
+    "ru": "фиста́шковый",
+    "ru_alt": "не́жно-сала́товый",
+    "en": "pistachio",
+    "en_alt": "pistachio green",
+    "en_ipa": "/pɪˈstæʃioʊ/",
+    "de": "Pistaziengrün",
+    "de_alt": "Pistazie",
+    "de_ipa": "/pɪsˈtaːtsi̯ənˌɡʁyːn/",
+    "anchor": "Shelled pistachio nut / pistachio gelato",
+    "nuance": "Soft, warm yellow-green — warmer and yellower than sage (шалфе́йный), softer than lime.",
+    "range_hexes": [
+      "#82AF64",
+      "#93C572",
+      "#AAD98C"
+    ],
+    "neighbors": [
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
+      },
+      {
+        "hex": "#84CC16",
+        "ru": "сала́товый",
+        "en": "lime green",
+        "de": "Limettengrün"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      }
+    ]
+  },
+  {
+    "key": "turquoise",
+    "hex": "#40E0D0",
+    "hue_family": "Blue-Green",
+    "tier": 1,
+    "ru": "бирюзо́вый",
+    "ru_alt": "я́рко-бирюзо́вый",
+    "en": "turquoise",
+    "en_alt": "bright blue-green",
+    "en_ipa": "/ˈtɜːrkwɔɪz/",
+    "de": "Türkis",
+    "de_alt": "Türkisblau",
+    "de_ipa": "/tʏʁˈkiːs/",
+    "anchor": "Turquoise gemstone / shallow tropical lagoon",
+    "nuance": "Bright, luminous medium cyan-green — much brighter than teal (Petrol), greener than pure cyan.",
+    "range_hexes": [
+      "#39C9BA",
+      "#40E0D0",
+      "#6DF4E4"
+    ],
+    "neighbors": [
+      {
+        "hex": "#7AE8F0",
+        "ru": "аквамари́новый",
+        "en": "aquamarine",
+        "de": "Aquamarin"
+      },
+      {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
+      },
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
+      }
+    ]
+  },
+  {
+    "key": "teal",
+    "hex": "#008080",
+    "hue_family": "Blue-Green",
+    "tier": 1,
+    "ru": "цвет морско́й волны́",
+    "ru_alt": "си́не-зелёный, тёмно-бирюзо́вый",
+    "en": "teal",
+    "en_alt": "deep blue-green",
+    "en_ipa": "/tiːl/",
+    "de": "Petrol",
+    "de_alt": "Petrolblau, Entenblau",
+    "de_ipa": "/peˈtʁoːl/",
+    "anchor": "Teal duck wing stripe / iridescent sheen of mineral oil on water",
+    "nuance": "False friend: DE 'Petrol' is this deep blue-green (never fuel in color context). Darker and more muted than turquoise (бирюзо́вый / Türkis).",
+    "range_hexes": [
+      "#006B6B",
+      "#008080",
+      "#379392"
+    ],
+    "neighbors": [
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
+        "hex": "#4E9A84",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
+      }
+    ]
+  },
+  {
+    "key": "cyan",
+    "hex": "#00B7EB",
+    "hue_family": "Blue-Green",
+    "tier": 1,
+    "ru": "циа́н",
+    "ru_alt": "я́рко-голубо́й, бирюзо́во-голубо́й",
+    "en": "cyan",
+    "en_alt": "aqua, process blue",
+    "en_ipa": "/ˈsaɪæn/",
+    "de": "Cyan",
+    "de_alt": "Zyan, Zyanblau",
+    "de_ipa": "/tsyˈaːn/",
+    "anchor": "CMYK cyan printer ink",
+    "nuance": "Pure bright greenish-blue — bluer than turquoise, more electric than natural sky blue (голубо́й).",
+    "range_hexes": [
+      "#00A1CF",
+      "#00B7EB",
+      "#4BCBFC"
+    ],
+    "neighbors": [
+      {
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
+      },
+      {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      },
+      {
+        "hex": "#40E0D0",
+        "ru": "бирюзо́вый",
+        "en": "turquoise",
+        "de": "Türkis"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      }
+    ]
+  },
+  {
+    "key": "aquamarine",
+    "hex": "#7AE8F0",
+    "hue_family": "Blue-Green",
+    "tier": 2,
+    "ru": "аквамари́новый",
+    "ru_alt": "аквамари́н, све́тло-бирюзо́вый",
+    "en": "aquamarine",
+    "en_alt": "pale sea blue-green",
+    "en_ipa": "/ˌækwəməˈriːn/",
+    "de": "Aquamarin",
+    "de_alt": "Aquamarinblau",
+    "de_ipa": "/akvamaˈʁiːn/",
+    "anchor": "Clear pale aquamarine crystal",
+    "nuance": "Very light, luminous pastel turquoise — lighter than turquoise and bluer than mint.",
+    "range_hexes": [
+      "#6ED1D8",
+      "#7AE8F0",
+      "#AAF9FF"
+    ],
+    "neighbors": [
+      {
+        "hex": "#40E0D0",
+        "ru": "бирюзо́вый",
+        "en": "turquoise",
+        "de": "Türkis"
+      },
+      {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      }
+    ]
+  },
+  {
+    "key": "sea-green",
+    "hex": "#2E8B57",
+    "hue_family": "Blue-Green",
+    "tier": 2,
+    "ru": "морско́й зелёный",
+    "ru_alt": "зелёно-бирюзо́вый",
+    "en": "sea green",
+    "en_alt": "medium sea green",
+    "en_ipa": "/siː ɡriːn/",
+    "de": "Seegrün",
+    "de_alt": "Meergrün",
+    "de_ipa": "/ˈzeːˌɡʁyːn/",
+    "anchor": "Deep coastal ocean water",
+    "nuance": "Clearly greener than teal (Petrol), slightly softer and cooler than grass green.",
+    "range_hexes": [
+      "#217648",
+      "#2E8B57",
+      "#4D9E6D"
+    ],
+    "neighbors": [
+      {
+        "hex": "#2E9E44",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      },
+      {
+        "hex": "#6B7B2B",
+        "ru": "оли́вковый",
+        "en": "olive",
+        "de": "Olivgrün"
+      },
+      {
+        "hex": "#4E9A84",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      },
+      {
+        "hex": "#00A86B",
+        "ru": "изумру́дный",
+        "en": "emerald",
+        "de": "Smaragdgrün"
+      }
+    ]
+  },
+  {
+    "key": "celadon",
+    "hex": "#B5D3AA",
+    "hue_family": "Blue-Green",
+    "tier": 2,
+    "ru": "селадо́н",
+    "ru_alt": "се́ро-мя́тный, бле́дно-нефри́товый",
+    "en": "celadon",
+    "en_alt": "pale jade gray-green",
+    "en_ipa": "/ˈsɛlədɒn/",
+    "de": "Seladon",
+    "de_alt": "Seladongrün",
+    "de_ipa": "/zelaˈdoːn/",
+    "anchor": "Traditional East Asian celadon porcelain glaze",
+    "nuance": "Delicate, slightly muted pale green — less blue than mint, brighter than sage.",
+    "range_hexes": [
+      "#A2BD98",
+      "#B5D3AA",
+      "#CBE8C1"
+    ],
+    "neighbors": [
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      },
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      }
+    ]
+  },
+  {
+    "key": "blue",
+    "hex": "#1D56D8",
+    "hue_family": "Blue",
+    "tier": 1,
+    "ru": "си́ний",
+    "ru_alt": "класси́ческий си́ний",
+    "en": "blue",
+    "en_alt": "medium-dark blue",
+    "en_ipa": "/bluː/",
+    "de": "Blau",
+    "de_alt": "Mittelblau",
+    "de_ipa": "/blaʊ̯/",
+    "anchor": "Clear deep blue ink / EU flag blue",
+    "nuance": "Crucial RU split: Russian treats dark/medium 'си́ний' and light 'голубо́й' as two completely separate basic colors (unlike EN 'blue' / DE 'Blau').",
+    "range_hexes": [
+      "#1144B9",
+      "#1D56D8",
+      "#376EE5"
+    ],
+    "neighbors": [
+      {
+        "hex": "#4169E1",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      },
+      {
+        "hex": "#007FFF",
+        "ru": "лазу́рный",
+        "en": "azure",
+        "de": "Azurblau"
+      },
+      {
+        "hex": "#003B99",
+        "ru": "ко́бальтовый",
+        "en": "cobalt blue",
+        "de": "Kobaltblau"
+      },
+      {
+        "hex": "#5B21B6",
+        "ru": "тёмно-фиоле́товый",
+        "en": "violet",
+        "de": "Violett"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      }
+    ]
+  },
+  {
+    "key": "sky-blue",
+    "hex": "#6EC6FF",
+    "hue_family": "Blue",
+    "tier": 1,
+    "ru": "голубо́й",
+    "ru_alt": "небе́сно-голубо́й",
+    "en": "sky blue",
+    "en_alt": "light blue, baby blue",
+    "en_ipa": "/skaɪ bluː/",
+    "de": "Himmelblau",
+    "de_alt": "Hellblau",
+    "de_ipa": "/ˈhɪməlˌblaʊ̯/",
+    "anchor": "Clear midday summer sky",
+    "nuance": "Basic color term in Russian ('голубо́й') — never call this 'си́ний' in Russian!",
+    "range_hexes": [
+      "#61B1E4",
+      "#6EC6FF",
+      "#A1D8FF"
+    ],
+    "neighbors": [
+      {
+        "hex": "#00B7EB",
+        "ru": "циа́н",
+        "en": "cyan",
+        "de": "Cyan"
+      },
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      },
+      {
+        "hex": "#7AE8F0",
+        "ru": "аквамари́новый",
+        "en": "aquamarine",
+        "de": "Aquamarin"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      }
+    ]
+  },
+  {
+    "key": "navy",
+    "hex": "#1B2A59",
+    "hue_family": "Blue",
+    "tier": 1,
+    "ru": "тёмно-си́ний",
+    "ru_alt": "морско́й си́ний, не́ви",
+    "en": "navy blue",
+    "en_alt": "navy",
+    "en_ipa": "/ˈneɪvi bluː/",
+    "de": "Marineblau",
+    "de_alt": "Dunkelblau, Navy",
+    "de_ipa": "/maˈʁiːnəˌblaʊ̯/",
+    "anchor": "Naval officer uniform / dark denim suit",
+    "nuance": "Very dark, almost-black blue — less purple than indigo (инди́го).",
+    "range_hexes": [
+      "#0E1A43",
+      "#1B2A59",
+      "#2C3C69"
+    ],
+    "neighbors": [
+      {
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
+      },
+      {
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
+      },
+      {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
+      },
+      {
+        "hex": "#003B99",
+        "ru": "ко́бальтовый",
+        "en": "cobalt blue",
+        "de": "Kobaltblau"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      }
+    ]
+  },
+  {
+    "key": "royal-blue",
+    "hex": "#4169E1",
+    "hue_family": "Blue",
+    "tier": 2,
+    "ru": "короле́вский си́ний",
+    "ru_alt": "я́рко-си́ний, ультрамари́н",
+    "en": "royal blue",
+    "en_alt": "vivid blue",
+    "en_ipa": "/ˈrɔɪəl bluː/",
+    "de": "Königsblau",
+    "de_alt": "Royalblau",
+    "de_ipa": "/ˈkøːnɪksˌblaʊ̯/",
+    "anchor": "Royal velvet sash / FC Schalke 04 jersey",
+    "nuance": "Saturated, luminous vivid blue with a subtle violet undertone — brighter than navy, richer than cornflower.",
+    "range_hexes": [
+      "#3457C3",
+      "#4169E1",
+      "#5780EF"
+    ],
+    "neighbors": [
+      {
+        "hex": "#1D56D8",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
+        "hex": "#007FFF",
+        "ru": "лазу́рный",
+        "en": "azure",
+        "de": "Azurblau"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
+      }
+    ]
+  },
+  {
+    "key": "cobalt",
+    "hex": "#003B99",
+    "hue_family": "Blue",
+    "tier": 2,
+    "ru": "ко́бальтовый",
+    "ru_alt": "ко́бальт, глубо́кий си́ний",
+    "en": "cobalt blue",
+    "en_alt": "cobalt",
+    "en_ipa": "/ˈkoʊbɔːlt bluː/",
+    "de": "Kobaltblau",
+    "de_alt": "Kobalt",
+    "de_ipa": "/ˈkoːbaltˌblaʊ̯/",
+    "anchor": "Gzhel / Delftware cobalt-blue porcelain glaze",
+    "nuance": "Deep, pure, intensely saturated mineral blue — slightly darker and less violet than royal blue.",
+    "range_hexes": [
+      "#002C77",
+      "#003B99",
+      "#1E51A7"
+    ],
+    "neighbors": [
+      {
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
+      },
+      {
+        "hex": "#1B2A59",
+        "ru": "тёмно-си́ний",
+        "en": "navy blue",
+        "de": "Marineblau"
+      },
+      {
+        "hex": "#5B21B6",
+        "ru": "тёмно-фиоле́товый",
+        "en": "violet",
+        "de": "Violett"
+      },
+      {
+        "hex": "#1D56D8",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
+      }
+    ]
+  },
+  {
+    "key": "azure",
+    "hex": "#007FFF",
+    "hue_family": "Blue",
+    "tier": 2,
+    "ru": "лазу́рный",
+    "ru_alt": "лазу́рь, я́рко-голубо́й",
+    "en": "azure",
+    "en_alt": "bright sky-cyan blue",
+    "en_ipa": "/ˈæʒər/",
+    "de": "Azurblau",
+    "de_alt": "Azur",
+    "de_ipa": "/aˈtsuːɐ̯ˌblaʊ̯/",
+    "anchor": "Côte d'Azur (Лазу́рный бе́рег) / Mediterranean sky",
+    "nuance": "Rich, vibrant hue halfway between pure blue and cyan — more intense than pastel sky blue.",
+    "range_hexes": [
+      "#006DDC",
+      "#007FFF",
+      "#4897FF"
+    ],
+    "neighbors": [
+      {
+        "hex": "#4169E1",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      },
+      {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
+        "hex": "#1D56D8",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
+        "hex": "#00B7EB",
+        "ru": "циа́н",
+        "en": "cyan",
+        "de": "Cyan"
+      }
+    ]
+  },
+  {
+    "key": "indigo",
+    "hex": "#3B2874",
+    "hue_family": "Blue",
+    "tier": 1,
+    "ru": "инди́го",
+    "ru_alt": "си́не-фиоле́товый",
+    "en": "indigo",
+    "en_alt": "deep blue-violet",
+    "en_ipa": "/ˈɪndɪɡoʊ/",
+    "de": "Indigo",
+    "de_alt": "Indigoblau",
+    "de_ipa": "/ˈɪndiɡo/",
+    "anchor": "Raw indigo-dyed denim / twilight sky",
+    "nuance": "Deep dark blue-violet — noticeably more purple than navy (Marineblau), darker and bluer than violet.",
+    "range_hexes": [
+      "#2B185C",
+      "#3B2874",
+      "#4B3D83"
+    ],
+    "neighbors": [
+      {
+        "hex": "#1B2A59",
+        "ru": "тёмно-си́ний",
+        "en": "navy blue",
+        "de": "Marineblau"
+      },
+      {
+        "hex": "#003B99",
+        "ru": "ко́бальтовый",
+        "en": "cobalt blue",
+        "de": "Kobaltblau"
+      },
+      {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
+      },
+      {
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
+      },
+      {
+        "hex": "#5B21B6",
+        "ru": "тёмно-фиоле́товый",
+        "en": "violet",
+        "de": "Violett"
+      }
+    ]
+  },
+  {
+    "key": "cornflower",
+    "hex": "#6495ED",
+    "hue_family": "Blue",
+    "tier": 2,
+    "ru": "василько́вый",
+    "ru_alt": "не́жно-си́ний",
+    "en": "cornflower blue",
+    "en_alt": "cornflower",
+    "en_ipa": "/ˈkɔːrnflaʊər bluː/",
+    "de": "Kornblumenblau",
+    "de_alt": "Kornblume",
+    "de_ipa": "/ˈkɔʁnbluːmənˌblaʊ̯/",
+    "anchor": "Wild blue cornflower (василёк / Kornblume) in a wheat field",
+    "nuance": "Medium-light, cheerful soft blue — warmer/bluer than sky blue, less purple than periwinkle.",
+    "range_hexes": [
+      "#5681D0",
+      "#6495ED",
+      "#7CAAFC"
+    ],
+    "neighbors": [
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      },
+      {
+        "hex": "#007FFF",
+        "ru": "лазу́рный",
+        "en": "azure",
+        "de": "Azurblau"
+      },
+      {
+        "hex": "#00B7EB",
+        "ru": "циа́н",
+        "en": "cyan",
+        "de": "Cyan"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      }
+    ]
+  },
+  {
+    "key": "steel-blue",
+    "hex": "#4682B4",
+    "hue_family": "Blue",
+    "tier": 2,
+    "ru": "стально́й си́ний",
+    "ru_alt": "си́зо-си́ний, се́ро-си́ний",
+    "en": "steel blue",
+    "en_alt": "blue-gray",
+    "en_ipa": "/stiːl bluː/",
+    "de": "Stahlblau",
+    "de_alt": "Taubenblau",
+    "de_ipa": "/ˈʃtaːlˌblaʊ̯/",
+    "anchor": "Blued tempered steel / cool winter harbor",
+    "nuance": "Muted, grayed medium blue — cooler and slightly greener than slate blue.",
+    "range_hexes": [
+      "#386E9B",
+      "#4682B4",
+      "#5F96C5"
+    ],
+    "neighbors": [
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      },
+      {
+        "hex": "#808080",
+        "ru": "се́рый",
+        "en": "gray",
+        "de": "Grau"
+      },
+      {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
+        "hex": "#4169E1",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      }
+    ]
+  },
+  {
+    "key": "periwinkle",
+    "hex": "#9FA8F8",
+    "hue_family": "Blue",
+    "tier": 2,
+    "ru": "барви́нковый",
+    "ru_alt": "сире́нево-голубо́й, лава́ндово-си́ний",
+    "en": "periwinkle",
+    "en_alt": "lavender blue",
+    "en_ipa": "/ˈpɛrɪwɪŋkəl/",
+    "de": "Immergrünblau",
+    "de_alt": "Lavendelblau, Hellviolettblau",
+    "de_ipa": "/ˈɪmɐɡʁyːnˌblaʊ̯/",
+    "anchor": "Periwinkle flower petals",
+    "nuance": "Pastel blue-violet — clearly bluer than lavender (лава́ндовый), more violet than cornflower.",
+    "range_hexes": [
+      "#8D95DD",
+      "#9FA8F8",
+      "#B6BFFF"
+    ],
+    "neighbors": [
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      },
+      {
+        "hex": "#C8A2C8",
+        "ru": "сире́невый",
+        "en": "lilac",
+        "de": "Flieder"
+      },
+      {
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
+      },
+      {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
+        "hex": "#00B7EB",
+        "ru": "циа́н",
+        "en": "cyan",
+        "de": "Cyan"
+      }
+    ]
+  },
+  {
+    "key": "slate-blue",
+    "hex": "#5E6D8C",
+    "hue_family": "Blue",
+    "tier": 2,
+    "ru": "гри́фельно-си́ний",
+    "ru_alt": "се́ро-си́ний, си́зый",
+    "en": "slate blue",
+    "en_alt": "dusty blue-gray",
+    "en_ipa": "/sleɪt bluː/",
+    "de": "Schieferblau",
+    "de_alt": "Blaugrau",
+    "de_ipa": "/ˈʃiːfɐˌblaʊ̯/",
+    "anchor": "Wet blue-gray roof slate",
+    "nuance": "Darker, grayer, and more muted than steel blue; RU 'си́зый' (pigeon-gray-blue) overlaps strongly here.",
+    "range_hexes": [
+      "#4D5B76",
+      "#5E6D8C",
+      "#72809D"
+    ],
+    "neighbors": [
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
+        "hex": "#808080",
+        "ru": "се́рый",
+        "en": "gray",
+        "de": "Grau"
+      },
+      {
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      },
+      {
+        "hex": "#8A7262",
+        "ru": "та́уп",
+        "en": "taupe",
+        "de": "Taupe"
+      },
+      {
+        "hex": "#4169E1",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      }
+    ]
+  },
+  {
+    "key": "purple",
+    "hex": "#7E22CE",
+    "hue_family": "Purple",
+    "tier": 1,
+    "ru": "фиоле́товый",
+    "ru_alt": "я́рко-фиоле́товый",
+    "en": "purple",
+    "en_alt": "royal purple",
+    "en_ipa": "/ˈpɜːrpəl/",
+    "de": "Lila",
+    "de_alt": "Violett",
+    "de_ipa": "/ˈliːla/",
+    "anchor": "Milka chocolate wrapper / amethyst iris",
+    "nuance": "False friend: everyday DE 'Lila' = EN 'purple' / RU 'фиоле́товый' (not pale RU 'лило́вый'!).",
+    "range_hexes": [
+      "#690FB0",
+      "#7E22CE",
+      "#8E46DC"
+    ],
+    "neighbors": [
+      {
+        "hex": "#5B21B6",
+        "ru": "тёмно-фиоле́товый",
+        "en": "violet",
+        "de": "Violett"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
+      },
+      {
+        "hex": "#1D56D8",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
+        "hex": "#4169E1",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      },
+      {
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
+      }
+    ]
+  },
+  {
+    "key": "violet",
+    "hex": "#5B21B6",
+    "hue_family": "Purple",
+    "tier": 2,
+    "ru": "тёмно-фиоле́товый",
+    "ru_alt": "фиа́лковый",
+    "en": "violet",
+    "en_alt": "blue-violet",
+    "en_ipa": "/ˈvaɪələt/",
+    "de": "Violett",
+    "de_alt": "Blauviolett",
+    "de_ipa": "/vi̯oˈlɛt/",
+    "anchor": "Violet flower / rainbow's short-wavelength edge",
+    "nuance": "Bluer and cooler than purple; sits directly between indigo and purple.",
+    "range_hexes": [
+      "#490D99",
+      "#5B21B6",
+      "#6B40C4"
+    ],
+    "neighbors": [
+      {
+        "hex": "#7E22CE",
+        "ru": "фиоле́товый",
+        "en": "purple",
+        "de": "Lila"
+      },
+      {
+        "hex": "#003B99",
+        "ru": "ко́бальтовый",
+        "en": "cobalt blue",
+        "de": "Kobaltblau"
+      },
+      {
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
+      },
+      {
+        "hex": "#1D56D8",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
+        "hex": "#4169E1",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      }
+    ]
+  },
+  {
+    "key": "lilac",
+    "hex": "#C8A2C8",
+    "hue_family": "Purple",
+    "tier": 1,
+    "ru": "сире́невый",
+    "ru_alt": "лило́вый",
+    "en": "lilac",
+    "en_alt": "pale pink-purple",
+    "en_ipa": "/ˈlaɪlək/",
+    "de": "Flieder",
+    "de_alt": "Fliederfarben, Helllila",
+    "de_ipa": "/ˈfliːdɐ/",
+    "anchor": "Spring lilac blossom (сире́нь / Flieder)",
+    "nuance": "Soft pale pinkish-purple — warmer and pinker than lavender (лава́ндовый). RU 'лило́вый' is very close.",
+    "range_hexes": [
+      "#B18FB1",
+      "#C8A2C8",
+      "#DBB8DB"
+    ],
+    "neighbors": [
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      },
+      {
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
+      },
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      },
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      }
+    ]
+  },
+  {
+    "key": "lavender",
+    "hex": "#B5A6E8",
+    "hue_family": "Purple",
+    "tier": 1,
+    "ru": "лава́ндовый",
+    "ru_alt": "не́жно-фиоле́товый",
+    "en": "lavender",
+    "en_alt": "light blue-purple",
+    "en_ipa": "/ˈlævəndər/",
+    "de": "Lavendel",
+    "de_alt": "Lavendelfarben",
+    "de_ipa": "/laˈvɛndəl/",
+    "anchor": "Provence lavender fields",
+    "nuance": "Cooler and bluer than lilac (сире́невый / Flieder), more purple than periwinkle.",
+    "range_hexes": [
+      "#A093CE",
+      "#B5A6E8",
+      "#C9BCFA"
+    ],
+    "neighbors": [
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      },
+      {
+        "hex": "#C8A2C8",
+        "ru": "сире́невый",
+        "en": "lilac",
+        "de": "Flieder"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      },
+      {
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
+      },
+      {
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
+      }
+    ]
+  },
+  {
+    "key": "plum",
+    "hex": "#673147",
+    "hue_family": "Purple",
+    "tier": 2,
+    "ru": "сли́вовый",
+    "ru_alt": "тёмно-лило́вый",
+    "en": "plum",
+    "en_alt": "reddish dark purple",
+    "en_ipa": "/plʌm/",
+    "de": "Pflaume",
+    "de_alt": "Pflaumenrot, Pflaumenfarben",
+    "de_ipa": "/ˈpflaʊ̯mə/",
+    "anchor": "Ripe dark purple-red plum skin",
+    "nuance": "RU literary stress is 'сли́вовый' (on first syllable!). Warmer/redder than aubergine, more purple than burgundy.",
+    "range_hexes": [
+      "#522236",
+      "#673147",
+      "#784559"
+    ],
+    "neighbors": [
+      {
+        "hex": "#6B1D1D",
+        "ru": "тёмно-бордо́вый",
+        "en": "maroon",
+        "de": "Kastanienrot"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#800020",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      },
+      {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
+      },
+      {
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
+      }
+    ]
+  },
+  {
+    "key": "aubergine",
+    "hex": "#4A1942",
+    "hue_family": "Purple",
+    "tier": 2,
+    "ru": "баклажа́новый",
+    "ru_alt": "баклажа́н",
+    "en": "aubergine",
+    "en_alt": "eggplant",
+    "en_ipa": "/ˈoʊbərʒiːn/",
+    "de": "Aubergine",
+    "de_alt": "Auberginenfarben",
+    "de_ipa": "/obɛʁˈʒiːnə/",
+    "anchor": "Glossy dark eggplant / aubergine skin",
+    "nuance": "Very dark, almost-black purple — darker and more purple than plum (сли́вовый).",
+    "range_hexes": [
+      "#360A30",
+      "#4A1942",
+      "#5B2D52"
+    ],
+    "neighbors": [
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#673147",
+        "ru": "сли́вовый",
+        "en": "plum",
+        "de": "Pflaume"
+      },
+      {
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
+      },
+      {
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
+      },
+      {
+        "hex": "#1B2A59",
+        "ru": "тёмно-си́ний",
+        "en": "navy blue",
+        "de": "Marineblau"
+      }
+    ]
+  },
+  {
+    "key": "mauve",
+    "hex": "#B784A7",
+    "hue_family": "Purple",
+    "tier": 2,
+    "ru": "ро́зово-лило́вый",
+    "ru_alt": "пы́льно-сире́невый, мов",
+    "en": "mauve",
+    "en_alt": "muted dusty lilac",
+    "en_ipa": "/moʊv/",
+    "de": "Mauve",
+    "de_alt": "Malvenfarben",
+    "de_ipa": "/moːf/",
+    "anchor": "Mallow flower / first synthetic Victorian dye",
+    "nuance": "Muted, grayed pinkish-violet — more purple than dusty rose (пы́льная ро́за), grayer and deeper than lilac.",
+    "range_hexes": [
+      "#A07292",
+      "#B784A7",
+      "#CA99BA"
+    ],
+    "neighbors": [
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      },
+      {
+        "hex": "#C8A2C8",
+        "ru": "сире́невый",
+        "en": "lilac",
+        "de": "Flieder"
+      },
+      {
+        "hex": "#808080",
+        "ru": "се́рый",
+        "en": "gray",
+        "de": "Grau"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      }
+    ]
+  },
+  {
+    "key": "amethyst",
+    "hex": "#9966CC",
+    "hue_family": "Purple",
+    "tier": 2,
+    "ru": "амети́стовый",
+    "ru_alt": "све́тло-фиоле́товый",
+    "en": "amethyst",
+    "en_alt": "medium bright purple",
+    "en_ipa": "/ˈæməθɪst/",
+    "de": "Amethyst",
+    "de_alt": "Amethystfarben",
+    "de_ipa": "/ameˈtʏst/",
+    "anchor": "Translucent purple amethyst quartz crystal",
+    "nuance": "Medium, luminous violet-purple — lighter than royal purple, more saturated than lavender or lilac.",
+    "range_hexes": [
+      "#8456B1",
+      "#9966CC",
+      "#AB7DDC"
+    ],
+    "neighbors": [
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
+        "hex": "#4169E1",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      },
+      {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
+        "hex": "#7E22CE",
+        "ru": "фиоле́товый",
+        "en": "purple",
+        "de": "Lila"
+      }
+    ]
+  },
+  {
+    "key": "brown",
+    "hex": "#7B4B2A",
+    "hue_family": "Brown & Neutral",
+    "tier": 1,
+    "ru": "кори́чневый",
+    "ru_alt": "древе́сно-кори́чневый",
+    "en": "brown",
+    "en_alt": "medium brown",
+    "en_ipa": "/braʊn/",
+    "de": "Braun",
+    "de_alt": "Mittelbraun",
+    "de_ipa": "/bʁaʊ̯n/",
+    "anchor": "Walnut wood / cinnamon bark (RU 'кори́ца')",
+    "nuance": "Standard focal medium brown — lighter than chocolate, less red than chestnut.",
+    "range_hexes": [
+      "#653B1D",
+      "#7B4B2A",
+      "#8C5F41"
+    ],
+    "neighbors": [
+      {
+        "hex": "#8D4024",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
+      },
+      {
+        "hex": "#A4421A",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      },
+      {
+        "hex": "#673147",
+        "ru": "сли́вовый",
+        "en": "plum",
+        "de": "Pflaume"
+      },
+      {
+        "hex": "#556B2F",
+        "ru": "боло́тный",
+        "en": "moss green",
+        "de": "Moosgrün"
+      },
+      {
+        "hex": "#960018",
+        "ru": "карми́нный",
+        "en": "carmine",
+        "de": "Karminrot"
+      }
+    ]
+  },
+  {
+    "key": "beige",
+    "hex": "#D8C6A8",
+    "hue_family": "Brown & Neutral",
+    "tier": 1,
+    "ru": "бе́жевый",
+    "ru_alt": "песо́чно-бе́жевый, теле́сный",
+    "en": "beige",
+    "en_alt": "sand, warm neutral",
+    "en_ipa": "/beɪʒ/",
+    "de": "Beige",
+    "de_alt": "Sandfarben",
+    "de_ipa": "/beːʒ/",
+    "anchor": "Unbleached linen / dry beach sand",
+    "nuance": "Light, warm sandy neutral — darker and browner than ivory/cream, warmer and lighter than taupe.",
+    "range_hexes": [
+      "#C2B297",
+      "#D8C6A8",
+      "#ECDBBF"
+    ],
+    "neighbors": [
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      }
+    ]
+  },
+  {
+    "key": "tan",
+    "hex": "#C29B6C",
+    "hue_family": "Brown & Neutral",
+    "tier": 2,
+    "ru": "рыжева́то-кори́чневый",
+    "ru_alt": "верблю́жий, цвет зага́ра",
+    "en": "tan",
+    "en_alt": "camel, light warm brown",
+    "en_ipa": "/tæn/",
+    "de": "Camel",
+    "de_alt": "Hellbraun, Sandbraun",
+    "de_ipa": "/ˈkæməl/",
+    "anchor": "Tanned leather / camel-hair coat",
+    "nuance": "Medium-light warm brown — darker and richer than beige, less gray than taupe.",
+    "range_hexes": [
+      "#AB885E",
+      "#C29B6C",
+      "#D5B085"
+    ],
+    "neighbors": [
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
+      },
+      {
+        "hex": "#E68A00",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      }
+    ]
+  },
+  {
+    "key": "taupe",
+    "hex": "#8A7262",
+    "hue_family": "Brown & Neutral",
+    "tier": 2,
+    "ru": "та́уп",
+    "ru_alt": "се́ро-кори́чневый",
+    "en": "taupe",
+    "en_alt": "warm gray-brown",
+    "en_ipa": "/toʊp/",
+    "de": "Taupe",
+    "de_alt": "Graubraun",
+    "de_ipa": "/toːp/",
+    "anchor": "French mole fur ('taupe' = mole) / warm river stone",
+    "nuance": "Exact 50/50 blend of gray and brown — much grayer than tan/beige, warmer than pure gray.",
+    "range_hexes": [
+      "#756052",
+      "#8A7262",
+      "#9C8677"
+    ],
+    "neighbors": [
+      {
+        "hex": "#808080",
+        "ru": "се́рый",
+        "en": "gray",
+        "de": "Grau"
+      },
+      {
+        "hex": "#B86234",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#6B7B2B",
+        "ru": "оли́вковый",
+        "en": "olive",
+        "de": "Olivgrün"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      }
+    ]
+  },
+  {
+    "key": "chocolate",
+    "hex": "#4A2C2A",
+    "hue_family": "Brown & Neutral",
+    "tier": 2,
+    "ru": "шокола́дный",
+    "ru_alt": "тёмно-кори́чневый",
+    "en": "chocolate",
+    "en_alt": "dark brown, espresso",
+    "en_ipa": "/ˈtʃɒklət/",
+    "de": "Schokoladenbraun",
+    "de_alt": "Dunkelbraun",
+    "de_ipa": "/ʃokoˈlaːdənˌbʁaʊ̯n/",
+    "anchor": "Dark 70% cocoa chocolate bar",
+    "nuance": "Deep, rich dark brown — noticeably darker than regular brown or chestnut.",
+    "range_hexes": [
+      "#371D1B",
+      "#4A2C2A",
+      "#5B3E3B"
+    ],
+    "neighbors": [
+      {
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
+      },
+      {
+        "hex": "#6B1D1D",
+        "ru": "тёмно-бордо́вый",
+        "en": "maroon",
+        "de": "Kastanienrot"
+      },
+      {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
+      },
+      {
+        "hex": "#673147",
+        "ru": "сли́вовый",
+        "en": "plum",
+        "de": "Pflaume"
+      },
+      {
+        "hex": "#1B4D3E",
+        "ru": "хво́йный",
+        "en": "pine green",
+        "de": "Tannengrün"
+      }
+    ]
+  },
+  {
+    "key": "chestnut",
+    "hex": "#8D4024",
+    "hue_family": "Brown & Neutral",
+    "tier": 2,
+    "ru": "кашта́новый",
+    "ru_alt": "краснова́то-кори́чневый",
+    "en": "chestnut",
+    "en_alt": "auburn brown",
+    "en_ipa": "/ˈtʃɛsnʌt/",
+    "de": "Kastanienbraun",
+    "de_alt": "Maronenbraun",
+    "de_ipa": "/kasˈtaːni̯ənˌbʁaʊ̯n/",
+    "anchor": "Glossy autumn horse-chestnut",
+    "nuance": "Rich reddish-brown — redder than regular brown, browner than rust or maroon.",
+    "range_hexes": [
+      "#753017",
+      "#8D4024",
+      "#9E563C"
+    ],
+    "neighbors": [
+      {
+        "hex": "#7B4B2A",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
+      },
+      {
+        "hex": "#A4421A",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      },
+      {
+        "hex": "#A21433",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#960018",
+        "ru": "карми́нный",
+        "en": "carmine",
+        "de": "Karminrot"
+      },
+      {
+        "hex": "#800020",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      }
+    ]
+  },
+  {
+    "key": "ivory",
+    "hex": "#F8F4E3",
+    "hue_family": "Brown & Neutral",
+    "tier": 1,
+    "ru": "слоно́вая кость",
+    "ru_alt": "а́йвори, тёпло-бе́лый",
+    "en": "ivory",
+    "en_alt": "warm off-white",
+    "en_ipa": "/ˈaɪvəri/",
+    "de": "Elfenbein",
+    "de_alt": "Elfenbeinfarben",
+    "de_ipa": "/ˈɛlfənˌbaɪ̯n/",
+    "anchor": "Piano keys / warm bridal silk",
+    "nuance": "Subtle warm off-white — whiter and less yellow than cream (кре́мовый), much lighter than beige.",
+    "range_hexes": [
+      "#E2DECF",
+      "#F8F4E3",
+      "#FFFEF7"
+    ],
+    "neighbors": [
+      {
+        "hex": "#FFFDD0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      }
+    ]
+  },
+  {
+    "key": "gray",
+    "hex": "#808080",
+    "hue_family": "Brown & Neutral",
+    "tier": 1,
+    "ru": "се́рый",
+    "ru_alt": "сре́дне-се́рый",
+    "en": "gray",
+    "en_alt": "grey, neutral gray",
+    "en_ipa": "/ɡreɪ/",
+    "de": "Grau",
+    "de_alt": "Mittelgrau",
+    "de_ipa": "/ɡʁaʊ̯/",
+    "anchor": "Overcast rain cloud / concrete",
+    "nuance": "Pure neutral 50% achromatic gray — notice it blends directly into the neutral #808080 calibration frame!",
+    "range_hexes": [
+      "#6D6D6D",
+      "#808080",
+      "#939393"
+    ],
+    "neighbors": [
+      {
+        "hex": "#8A7262",
+        "ru": "та́уп",
+        "en": "taupe",
+        "de": "Taupe"
+      },
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#4E9A84",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      }
+    ]
+  },
+  {
+    "key": "silver",
+    "hex": "#C0C5CE",
+    "hue_family": "Brown & Neutral",
+    "tier": 1,
+    "ru": "серебри́стый",
+    "ru_alt": "сере́бряный, све́тло-се́рый",
+    "en": "silver",
+    "en_alt": "cool light gray",
+    "en_ipa": "/ˈsɪlvər/",
+    "de": "Silber",
+    "de_alt": "Silbergrau",
+    "de_ipa": "/ˈzɪlbɐ/",
+    "anchor": "Brushed aluminum / sterling silver",
+    "nuance": "Bright, crisp, very slightly cool light gray — noticeably lighter than neutral gray.",
+    "range_hexes": [
+      "#ACB0B8",
+      "#C0C5CE",
+      "#D5DAE2"
+    ],
+    "neighbors": [
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#C8A2C8",
+        "ru": "сире́невый",
+        "en": "lilac",
+        "de": "Flieder"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      }
+    ]
+  },
+  {
+    "key": "charcoal",
+    "hex": "#36393F",
+    "hue_family": "Brown & Neutral",
+    "tier": 1,
+    "ru": "антраци́товый",
+    "ru_alt": "у́гольно-се́рый, тёмно-се́рый",
+    "en": "charcoal",
+    "en_alt": "anthracite, dark gray",
+    "en_ipa": "/ˈtʃɑːrkoʊl/",
+    "de": "Anthrazit",
+    "de_alt": "Dunkelgrau, Graphitgrau",
+    "de_ipa": "/antʁaˈtsiːt/",
+    "anchor": "Drawing charcoal / German anthracite window frames",
+    "nuance": "DE 'Anthrazit' is the #1 everyday word for dark charcoal gray (especially in clothing, cars, architecture).",
+    "range_hexes": [
+      "#26292E",
+      "#36393F",
+      "#474A50"
+    ],
+    "neighbors": [
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#1B4D3E",
+        "ru": "хво́йный",
+        "en": "pine green",
+        "de": "Tannengrün"
+      },
+      {
+        "hex": "#1B2A59",
+        "ru": "тёмно-си́ний",
+        "en": "navy blue",
+        "de": "Marineblau"
+      },
+      {
+        "hex": "#673147",
+        "ru": "сли́вовый",
+        "en": "plum",
+        "de": "Pflaume"
+      },
+      {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
+      }
+    ]
+  }
+]

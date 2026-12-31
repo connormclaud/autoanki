@@ -1385,31 +1385,120 @@ def oklab_dist(c1: tuple[float, float, float], c2: tuple[float, float, float]) -
     return math.sqrt((c1[0] - c2[0]) ** 2 + (c1[1] - c2[1]) ** 2 + (c1[2] - c2[2]) ** 2)
 
 
-def build_dataset() -> list[dict[str, Any]]:
-    """Enrich all 80 shades with OKLab shade ranges and 5 nearest perceptual neighbors."""
-    labs = {s["key"]: hex_to_oklab(s["hex"]) for s in SHADES}
+def _srgb_to_xyz(hex_str: str) -> tuple[float, float, float]:
+    r = _srgb_to_linear(int(hex_str[1:3], 16) / 255.0)
+    g = _srgb_to_linear(int(hex_str[3:5], 16) / 255.0)
+    b = _srgb_to_linear(int(hex_str[5:7], 16) / 255.0)
+    return (
+        r * 0.4124564 + g * 0.3575761 + b * 0.1804375,
+        r * 0.2126729 + g * 0.7151522 + b * 0.0721750,
+        r * 0.0193339 + g * 0.1191920 + b * 0.9503041,
+    )
+
+
+def hex_to_cielab(hex_str: str) -> tuple[float, float, float]:
+    """Convert #RRGGBB to D65 CIELAB (L*, a*, b*)."""
+    x, y, z = _srgb_to_xyz(hex_str)
+
+    def _f(t: float) -> float:
+        return t ** (1.0 / 3.0) if t > 0.008856 else 7.787 * t + 16.0 / 116.0
+
+    fx, fy, fz = _f(x / 0.95047), _f(y / 1.00000), _f(z / 1.08883)
+    return (116.0 * fy - 16.0, 500.0 * (fx - fy), 200.0 * (fy - fz))
+
+
+def ciede2000(lab1: tuple[float, float, float], lab2: tuple[float, float, float]) -> float:
+    """Compute exact CIEDE2000 perceptual color difference (ΔE00)."""
+    L1, a1, b1 = lab1
+    L2, a2, b2 = lab2
+    C1, C2 = math.hypot(a1, b1), math.hypot(a2, b2)
+    Cbar = 0.5 * (C1 + C2)
+    G = 0.5 * (1.0 - math.sqrt((Cbar**7) / (Cbar**7 + 25.0**7)))
+    a1p, a2p = (1.0 + G) * a1, (1.0 + G) * a2
+    C1p, C2p = math.hypot(a1p, b1), math.hypot(a2p, b2)
+    h1p = math.degrees(math.atan2(b1, a1p)) % 360.0 if C1p else 0.0
+    h2p = math.degrees(math.atan2(b2, a2p)) % 360.0 if C2p else 0.0
+    dLp, dCp = L2 - L1, C2p - C1p
+    if C1p * C2p == 0.0:
+        dhp = 0.0
+    else:
+        dh = h2p - h1p
+        if abs(dh) <= 180.0:
+            dhp = dh
+        elif dh > 180.0:
+            dhp = dh - 360.0
+        else:
+            dhp = dh + 360.0
+    dHp = 2.0 * math.sqrt(C1p * C2p) * math.sin(math.radians(dhp / 2.0))
+    Lbarp, Cbarp = 0.5 * (L1 + L2), 0.5 * (C1p + C2p)
+    if C1p * C2p == 0.0:
+        Hbarp = h1p + h2p
+    elif abs(h1p - h2p) <= 180.0:
+        Hbarp = 0.5 * (h1p + h2p)
+    elif h1p + h2p < 360.0:
+        Hbarp = 0.5 * (h1p + h2p + 360.0)
+    else:
+        Hbarp = 0.5 * (h1p + h2p - 360.0)
+    T = (
+        1.0
+        - 0.17 * math.cos(math.radians(Hbarp - 30.0))
+        + 0.24 * math.cos(math.radians(2.0 * Hbarp))
+        + 0.32 * math.cos(math.radians(3.0 * Hbarp + 6.0))
+        - 0.20 * math.cos(math.radians(4.0 * Hbarp - 63.0))
+    )
+    dtheta = 30.0 * math.exp(-(((Hbarp - 275.0) / 25.0) ** 2))
+    RC = 2.0 * math.sqrt((Cbarp**7) / (Cbarp**7 + 25.0**7))
+    SL = 1.0 + (0.015 * ((Lbarp - 50.0) ** 2)) / math.sqrt(20.0 + (Lbarp - 50.0) ** 2)
+    SC = 1.0 + 0.045 * Cbarp
+    SH = 1.0 + 0.015 * Cbarp * T
+    RT = -math.sin(math.radians(2.0 * dtheta)) * RC
+    return math.sqrt(
+        (dLp / SL) ** 2 + (dCp / SC) ** 2 + (dHp / SH) ** 2 + RT * (dCp / SC) * (dHp / SH)
+    )
+
+
+def _nb_entry(shade: dict[str, Any]) -> dict[str, str]:
+    return {
+        "hex": shade["hex"].upper(),
+        "ru": shade["ru"],
+        "en": shade["en"],
+        "de": shade["de"],
+    }
+
+
+def build_dataset(picker_min_de: float = 12.0, distractor_min_de: float = 10.0) -> list[dict[str, Any]]:
+    """Enrich all 80 shades with OKLab shade ranges, true closest CIEDE2000 neighbors, and dE>=12 picker distractors."""
+    cielabs = {s["key"]: hex_to_cielab(s["hex"]) for s in SHADES}
     result: list[dict[str, Any]] = []
 
     for shade in SHADES:
-        my_lab = labs[shade["key"]]
+        my_lab = cielabs[shade["key"]]
         others = sorted(
             (s for s in SHADES if s["key"] != shade["key"]),
-            key=lambda s: oklab_dist(my_lab, labs[s["key"]]),
+            key=lambda s: ciede2000(my_lab, cielabs[s["key"]]),
         )
-        neighbors = [
-            {
-                "hex": nb["hex"].upper(),
-                "ru": nb["ru"],
-                "en": nb["en"],
-                "de": nb["de"],
-            }
-            for nb in others[:5]
-        ]
+        back_neighbors = [_nb_entry(nb) for nb in others[:5]]
+
+        # Picker distractors: closest shades with ΔE00 >= picker_min_de from target
+        # and >= distractor_min_de from each other so no two choices look identical.
+        picker_selected: list[dict[str, Any]] = []
+        for cand in others:
+            if ciede2000(my_lab, cielabs[cand["key"]]) < picker_min_de:
+                continue
+            if all(
+                ciede2000(cielabs[cand["key"]], cielabs[prev["key"]]) >= distractor_min_de
+                for prev in picker_selected
+            ):
+                picker_selected.append(cand)
+                if len(picker_selected) == 5:
+                    break
+
         enriched = {
             **shade,
             "hex": shade["hex"].upper(),
             "range_hexes": make_range_hexes(shade["hex"]),
-            "neighbors": neighbors,
+            "neighbors": back_neighbors,
+            "picker_neighbors": [_nb_entry(nb) for nb in picker_selected],
         }
         result.append(enriched)
     return result

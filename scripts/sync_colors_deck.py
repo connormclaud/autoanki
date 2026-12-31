@@ -502,7 +502,8 @@ $calib_bar
   const lang = meta.dataset.lang || "en";
   let neighbors = [];
   try {
-    neighbors = JSON.parse(rawNb.textContent || "[]");
+    const parsed = JSON.parse(rawNb.textContent || "[]");
+    neighbors = Array.isArray(parsed) ? parsed : (parsed.picker || parsed.back || []);
   } catch (_) {
     neighbors = [];
   }
@@ -654,7 +655,8 @@ $calib_bar
   if (nbGrid && rawNb) {
     let neighbors = [];
     try {
-      neighbors = JSON.parse(rawNb.textContent || "[]");
+      const parsed = JSON.parse(rawNb.textContent || "[]");
+      neighbors = Array.isArray(parsed) ? parsed : (parsed.back || parsed.picker || []);
     } catch (_) {
       neighbors = [];
     }
@@ -790,16 +792,17 @@ def validate_colors(colors: list[dict[str, Any]]) -> None:
                 msg = f"{key}: invalid range hex {rh!r}"
                 raise ValueError(msg)
 
-        seen_hexes = {main_hex.upper()}
-        for nb in color.get("neighbors") or []:
-            nb_hex = nb.get("hex")
-            if not isinstance(nb_hex, str) or not HEX_RE.match(nb_hex):
-                msg = f"{key}: invalid neighbor hex {nb_hex!r}"
-                raise ValueError(msg)
-            if nb_hex.upper() in seen_hexes:
-                msg = f"{key}: duplicate or self-overlapping neighbor hex {nb_hex!r}"
-                raise ValueError(msg)
-            seen_hexes.add(nb_hex.upper())
+        for list_name in ("neighbors", "picker_neighbors"):
+            seen_hexes = {main_hex.upper()}
+            for nb in color.get(list_name) or []:
+                nb_hex = nb.get("hex")
+                if not isinstance(nb_hex, str) or not HEX_RE.match(nb_hex):
+                    msg = f"{key}: invalid {list_name} hex {nb_hex!r}"
+                    raise ValueError(msg)
+                if nb_hex.upper() in seen_hexes:
+                    msg = f"{key}: duplicate or self-overlapping {list_name} hex {nb_hex!r}"
+                    raise ValueError(msg)
+                seen_hexes.add(nb_hex.upper())
 
 
 def invoke(action: str, **params: Any) -> Any:
@@ -859,7 +862,9 @@ def _esc(val: Any) -> str:
 def color_to_fields(color: dict[str, Any]) -> dict[str, str]:
     """Convert a validated color JSON record into HTML-safe Anki note fields."""
     range_hexes = color.get("range_hexes") or [color["hex"]]
-    neighbors = color.get("neighbors") or []
+    back_neighbors = color.get("neighbors") or []
+    picker_neighbors = color.get("picker_neighbors") or back_neighbors
+    neighbors_payload = {"back": back_neighbors, "picker": picker_neighbors}
     return {
         "Key": str(color["key"]),
         "Hex": str(color["hex"]),
@@ -876,7 +881,7 @@ def color_to_fields(color: dict[str, Any]) -> dict[str, str]:
         "DE_IPA": _esc(color.get("de_ipa")),
         "Anchor": _esc(color.get("anchor")),
         "Nuance": _esc(color.get("nuance")),
-        "NeighborsJSON": _esc(json.dumps(neighbors, ensure_ascii=False)),
+        "NeighborsJSON": _esc(json.dumps(neighbors_payload, ensure_ascii=False)),
     }
 
 

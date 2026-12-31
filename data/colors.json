@@ -21,16 +21,16 @@
     ],
     "neighbors": [
       {
-        "hex": "#DC143C",
-        "ru": "мали́новый",
-        "en": "crimson",
-        "de": "Karmesinrot"
-      },
-      {
         "hex": "#B23A12",
         "ru": "ржа́вый",
         "en": "rust",
         "de": "Rostrot"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
       },
       {
         "hex": "#FF2400",
@@ -39,16 +39,48 @@
         "de": "Scharlachrot"
       },
       {
-        "hex": "#C72C68",
-        "ru": "я́годно-ро́зовый",
-        "en": "raspberry",
-        "de": "Himbeerrot"
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
       },
       {
         "hex": "#F05822",
         "ru": "ки́новарь",
         "en": "vermilion",
         "de": "Zinnoberrot"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#A85B28",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
+        "hex": "#7A351E",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
+      },
+      {
+        "hex": "#FF7568",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
       }
     ]
   },
@@ -86,22 +118,54 @@
         "de": "Rot"
       },
       {
-        "hex": "#DC143C",
-        "ru": "мали́новый",
-        "en": "crimson",
-        "de": "Karmesinrot"
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
       },
       {
-        "hex": "#E35D7A",
-        "ru": "ро́зово-кра́сный",
-        "en": "rose",
-        "de": "Rosé"
+        "hex": "#B23A12",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
       },
       {
         "hex": "#FF7568",
         "ru": "кора́лловый",
         "en": "coral",
         "de": "Korallenrot"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#B23A12",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      },
+      {
+        "hex": "#FF7568",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#F57C00",
+        "ru": "ора́нжевый",
+        "en": "orange",
+        "de": "Orange"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
       }
     ]
   },
@@ -133,16 +197,48 @@
         "de": "Rot"
       },
       {
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
         "hex": "#C72C68",
         "ru": "я́годно-ро́зовый",
         "en": "raspberry",
         "de": "Himbeerrot"
       },
       {
-        "hex": "#FF2400",
-        "ru": "а́лый",
-        "en": "scarlet",
-        "de": "Scharlachrot"
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#C72C68",
+        "ru": "я́годно-ро́зовый",
+        "en": "raspberry",
+        "de": "Himbeerrot"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
       },
       {
         "hex": "#B23A12",
@@ -151,10 +247,10 @@
         "de": "Rostrot"
       },
       {
-        "hex": "#D60082",
-        "ru": "мадже́нта",
-        "en": "magenta",
-        "de": "Magenta"
+        "hex": "#FF2400",
+        "ru": "а́лый",
+        "en": "scarlet",
+        "de": "Scharlachrot"
       }
     ]
   },
@@ -192,11 +288,25 @@
         "de": "Terrakotta"
       },
       {
+        "hex": "#FF7568",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
         "hex": "#F57C00",
         "ru": "ора́нжевый",
         "en": "orange",
         "de": "Orange"
       },
+      {
+        "hex": "#D91616",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#FF7568",
         "ru": "кора́лловый",
@@ -204,10 +314,28 @@
         "de": "Korallenrot"
       },
       {
-        "hex": "#C97500",
-        "ru": "янта́рный",
-        "en": "amber",
-        "de": "Bernsteinfarben"
+        "hex": "#F57C00",
+        "ru": "ора́нжевый",
+        "en": "orange",
+        "de": "Orange"
+      },
+      {
+        "hex": "#D91616",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
+      },
+      {
+        "hex": "#A85B28",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
+        "hex": "#FBA292",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
       }
     ]
   },
@@ -233,16 +361,16 @@
     ],
     "neighbors": [
       {
-        "hex": "#75002D",
-        "ru": "бордо́вый",
-        "en": "burgundy",
-        "de": "Bordeauxrot"
-      },
-      {
         "hex": "#A81230",
         "ru": "вишнёвый",
         "en": "cherry red",
         "de": "Kirschrot"
+      },
+      {
+        "hex": "#5E1D15",
+        "ru": "тёмно-бордо́вый",
+        "en": "maroon",
+        "de": "Kastanienrot"
       },
       {
         "hex": "#7A351E",
@@ -251,16 +379,48 @@
         "de": "Kastanienbraun"
       },
       {
+        "hex": "#75002D",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      },
+      {
+        "hex": "#B23A12",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#B23A12",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
         "hex": "#673147",
         "ru": "сли́вовый",
         "en": "plum",
         "de": "Pflaume"
       },
       {
-        "hex": "#5E1D15",
-        "ru": "тёмно-бордо́вый",
-        "en": "maroon",
-        "de": "Kastanienrot"
+        "hex": "#6E472B",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
       }
     ]
   },
@@ -286,10 +446,22 @@
     ],
     "neighbors": [
       {
+        "hex": "#673147",
+        "ru": "сли́вовый",
+        "en": "plum",
+        "de": "Pflaume"
+      },
+      {
         "hex": "#8E001A",
         "ru": "карми́нный",
         "en": "carmine",
         "de": "Karminrot"
+      },
+      {
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
       },
       {
         "hex": "#5E1D15",
@@ -298,22 +470,42 @@
         "de": "Kastanienrot"
       },
       {
-        "hex": "#673147",
-        "ru": "сли́вовый",
-        "en": "plum",
-        "de": "Pflaume"
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
       },
       {
-        "hex": "#7A351E",
-        "ru": "кашта́новый",
-        "en": "chestnut",
-        "de": "Kastanienbraun"
+        "hex": "#5E1D15",
+        "ru": "тёмно-бордо́вый",
+        "en": "maroon",
+        "de": "Kastanienrot"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
       },
       {
         "hex": "#4A1942",
         "ru": "баклажа́новый",
         "en": "aubergine",
         "de": "Aubergine"
+      },
+      {
+        "hex": "#C72C68",
+        "ru": "я́годно-ро́зовый",
+        "en": "raspberry",
+        "de": "Himbeerrot"
       }
     ]
   },
@@ -339,6 +531,18 @@
     ],
     "neighbors": [
       {
+        "hex": "#7A351E",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
+      },
+      {
+        "hex": "#8E001A",
+        "ru": "карми́нный",
+        "en": "carmine",
+        "de": "Karminrot"
+      },
+      {
         "hex": "#4A2C2A",
         "ru": "шокола́дный",
         "en": "chocolate",
@@ -351,22 +555,42 @@
         "de": "Bordeauxrot"
       },
       {
+        "hex": "#6E472B",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#75002D",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      },
+      {
+        "hex": "#6E472B",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
+      },
+      {
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
         "hex": "#673147",
         "ru": "сли́вовый",
         "en": "plum",
         "de": "Pflaume"
       },
       {
-        "hex": "#7A351E",
-        "ru": "кашта́новый",
-        "en": "chestnut",
-        "de": "Kastanienbraun"
-      },
-      {
-        "hex": "#4A1942",
-        "ru": "баклажа́новый",
-        "en": "aubergine",
-        "de": "Aubergine"
+        "hex": "#B23A12",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
       }
     ]
   },
@@ -398,10 +622,36 @@
         "de": "Karminrot"
       },
       {
-        "hex": "#B23A12",
-        "ru": "ржа́вый",
-        "en": "rust",
-        "de": "Rostrot"
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#75002D",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      },
+      {
+        "hex": "#C72C68",
+        "ru": "я́годно-ро́зовый",
+        "en": "raspberry",
+        "de": "Himbeerrot"
+      },
+      {
+        "hex": "#7A351E",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#75002D",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
       },
       {
         "hex": "#C72C68",
@@ -420,6 +670,12 @@
         "ru": "кра́сный",
         "en": "red",
         "de": "Rot"
+      },
+      {
+        "hex": "#673147",
+        "ru": "сли́вовый",
+        "en": "plum",
+        "de": "Pflaume"
       }
     ]
   },
@@ -445,16 +701,48 @@
     ],
     "neighbors": [
       {
+        "hex": "#FBA292",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
+      },
+      {
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
         "hex": "#F05822",
         "ru": "ки́новарь",
         "en": "vermilion",
         "de": "Zinnoberrot"
       },
       {
-        "hex": "#F57C00",
-        "ru": "ора́нжевый",
-        "en": "orange",
-        "de": "Orange"
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
       },
       {
         "hex": "#E35D7A",
@@ -463,16 +751,16 @@
         "de": "Rosé"
       },
       {
-        "hex": "#FBA292",
-        "ru": "лососёвый",
-        "en": "salmon",
-        "de": "Lachsfarben"
+        "hex": "#FF2400",
+        "ru": "а́лый",
+        "en": "scarlet",
+        "de": "Scharlachrot"
       },
       {
-        "hex": "#C08081",
-        "ru": "пы́льная ро́за",
-        "en": "dusty rose",
-        "de": "Altrosa"
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
       }
     ]
   },
@@ -498,10 +786,10 @@
     ],
     "neighbors": [
       {
-        "hex": "#C97500",
-        "ru": "янта́рный",
-        "en": "amber",
-        "de": "Bernsteinfarben"
+        "hex": "#F05822",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
       },
       {
         "hex": "#A85B28",
@@ -510,10 +798,36 @@
         "de": "Kupferfarben"
       },
       {
-        "hex": "#F05822",
-        "ru": "ки́новарь",
-        "en": "vermilion",
-        "de": "Zinnoberrot"
+        "hex": "#FF2400",
+        "ru": "а́лый",
+        "en": "scarlet",
+        "de": "Scharlachrot"
+      },
+      {
+        "hex": "#D91616",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
+      },
+      {
+        "hex": "#B23A12",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#D91616",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
+      },
+      {
+        "hex": "#FF7568",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
       },
       {
         "hex": "#C08081",
@@ -522,10 +836,16 @@
         "de": "Altrosa"
       },
       {
-        "hex": "#E35D7A",
-        "ru": "ро́зово-кра́сный",
-        "en": "rose",
-        "de": "Rosé"
+        "hex": "#8A7262",
+        "ru": "та́уп",
+        "en": "taupe",
+        "de": "Taupe"
+      },
+      {
+        "hex": "#C97500",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
       }
     ]
   },
@@ -557,16 +877,16 @@
         "de": "Flieder"
       },
       {
-        "hex": "#FBA292",
-        "ru": "лососёвый",
-        "en": "salmon",
-        "de": "Lachsfarben"
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
       },
       {
-        "hex": "#B5A6E8",
-        "ru": "лава́ндовый",
-        "en": "lavender",
-        "de": "Lavendel"
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
       },
       {
         "hex": "#F2C6C2",
@@ -575,10 +895,42 @@
         "de": "Zartrosa"
       },
       {
-        "hex": "#FF7568",
-        "ru": "кора́лловый",
-        "en": "coral",
-        "de": "Korallenrot"
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      },
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
+        "hex": "#FBA292",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
       }
     ]
   },
@@ -604,34 +956,66 @@
     ],
     "neighbors": [
       {
-        "hex": "#FF7568",
-        "ru": "кора́лловый",
-        "en": "coral",
-        "de": "Korallenrot"
-      },
-      {
-        "hex": "#C86446",
-        "ru": "террако́товый",
-        "en": "terracotta",
-        "de": "Terrakotta"
-      },
-      {
         "hex": "#C08081",
         "ru": "пы́льная ро́за",
         "en": "dusty rose",
         "de": "Altrosa"
       },
       {
-        "hex": "#F05822",
-        "ru": "ки́новарь",
-        "en": "vermilion",
-        "de": "Zinnoberrot"
+        "hex": "#C72C68",
+        "ru": "я́годно-ро́зовый",
+        "en": "raspberry",
+        "de": "Himbeerrot"
       },
+      {
+        "hex": "#FF7568",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
+        "hex": "#FF00AA",
+        "ru": "фу́ксия",
+        "en": "fuchsia",
+        "de": "Fuchsia"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#C72C68",
         "ru": "я́годно-ро́зовый",
         "en": "raspberry",
         "de": "Himbeerrot"
+      },
+      {
+        "hex": "#FF7568",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
+        "hex": "#FF00AA",
+        "ru": "фу́ксия",
+        "en": "fuchsia",
+        "de": "Fuchsia"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
       }
     ]
   },
@@ -657,6 +1041,50 @@
     ],
     "neighbors": [
       {
+        "hex": "#FF7568",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
         "hex": "#F4A460",
         "ru": "абрико́совый",
         "en": "apricot",
@@ -669,22 +1097,10 @@
         "de": "Rosa"
       },
       {
-        "hex": "#F2C6C2",
-        "ru": "пу́дровый",
-        "en": "blush",
-        "de": "Zartrosa"
-      },
-      {
-        "hex": "#D8C6A8",
-        "ru": "бе́жевый",
-        "en": "beige",
-        "de": "Beige"
-      },
-      {
-        "hex": "#FF7568",
-        "ru": "кора́лловый",
-        "en": "coral",
-        "de": "Korallenrot"
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
       }
     ]
   },
@@ -710,10 +1126,54 @@
     ],
     "neighbors": [
       {
+        "hex": "#FBA292",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
+      },
+      {
         "hex": "#FFCBA4",
         "ru": "пе́рсиковый",
         "en": "peach",
         "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
+      },
+      {
+        "hex": "#C8A2C8",
+        "ru": "сире́невый",
+        "en": "lilac",
+        "de": "Flieder"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
+      },
+      {
+        "hex": "#C8A2C8",
+        "ru": "сире́невый",
+        "en": "lilac",
+        "de": "Flieder"
       },
       {
         "hex": "#D8C6A8",
@@ -726,18 +1186,6 @@
         "ru": "серебри́стый",
         "en": "silver",
         "de": "Silber"
-      },
-      {
-        "hex": "#FBA292",
-        "ru": "лососёвый",
-        "en": "salmon",
-        "de": "Lachsfarben"
-      },
-      {
-        "hex": "#B5D3AA",
-        "ru": "селадо́н",
-        "en": "celadon",
-        "de": "Seladon"
       }
     ]
   },
@@ -781,16 +1229,48 @@
         "de": "Himbeerrot"
       },
       {
-        "hex": "#DC143C",
-        "ru": "мали́новый",
-        "en": "crimson",
-        "de": "Karmesinrot"
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
       },
       {
-        "hex": "#FF7568",
-        "ru": "кора́лловый",
-        "en": "coral",
-        "de": "Korallenrot"
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
+        "hex": "#C72C68",
+        "ru": "я́годно-ро́зовый",
+        "en": "raspberry",
+        "de": "Himbeerrot"
+      },
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       }
     ]
   },
@@ -828,11 +1308,25 @@
         "de": "Fuchsia"
       },
       {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
         "hex": "#DC143C",
         "ru": "мали́новый",
         "en": "crimson",
         "de": "Karmesinrot"
       },
+      {
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#E35D7A",
         "ru": "ро́зово-кра́сный",
@@ -840,10 +1334,28 @@
         "de": "Rosé"
       },
       {
-        "hex": "#D91616",
-        "ru": "кра́сный",
-        "en": "red",
-        "de": "Rot"
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       }
     ]
   },
@@ -869,10 +1381,54 @@
     ],
     "neighbors": [
       {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
         "hex": "#B784A7",
         "ru": "ро́зово-лило́вый",
         "en": "mauve",
         "de": "Mauve"
+      },
+      {
+        "hex": "#FF7568",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
+        "hex": "#FBA292",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
+      },
+      {
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
+        "hex": "#FF7568",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
+        "hex": "#FBA292",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
       },
       {
         "hex": "#C86446",
@@ -881,22 +1437,10 @@
         "de": "Terrakotta"
       },
       {
-        "hex": "#C29B6C",
-        "ru": "рыжева́то-кори́чневый",
-        "en": "tan",
-        "de": "Camel"
-      },
-      {
-        "hex": "#E35D7A",
-        "ru": "ро́зово-кра́сный",
-        "en": "rose",
-        "de": "Rosé"
-      },
-      {
-        "hex": "#A69B6A",
-        "ru": "ха́ки",
-        "en": "khaki",
-        "de": "Khaki"
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
       }
     ]
   },
@@ -928,16 +1472,16 @@
         "de": "Magenta"
       },
       {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
         "hex": "#DC143C",
         "ru": "мали́новый",
         "en": "crimson",
         "de": "Karmesinrot"
-      },
-      {
-        "hex": "#D91616",
-        "ru": "кра́сный",
-        "en": "red",
-        "de": "Rot"
       },
       {
         "hex": "#A81230",
@@ -946,10 +1490,42 @@
         "de": "Kirschrot"
       },
       {
+        "hex": "#FF00AA",
+        "ru": "фу́ксия",
+        "en": "fuchsia",
+        "de": "Fuchsia"
+      }
+    ],
+    "picker_neighbors": [
+      {
         "hex": "#E35D7A",
         "ru": "ро́зово-кра́сный",
         "en": "rose",
         "de": "Rosé"
+      },
+      {
+        "hex": "#DC143C",
+        "ru": "мали́новый",
+        "en": "crimson",
+        "de": "Karmesinrot"
+      },
+      {
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#FF00AA",
+        "ru": "фу́ксия",
+        "en": "fuchsia",
+        "de": "Fuchsia"
+      },
+      {
+        "hex": "#75002D",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
       }
     ]
   },
@@ -975,18 +1551,6 @@
     ],
     "neighbors": [
       {
-        "hex": "#F05822",
-        "ru": "ки́новарь",
-        "en": "vermilion",
-        "de": "Zinnoberrot"
-      },
-      {
-        "hex": "#FF7568",
-        "ru": "кора́лловый",
-        "en": "coral",
-        "de": "Korallenrot"
-      },
-      {
         "hex": "#C97500",
         "ru": "янта́рный",
         "en": "amber",
@@ -999,10 +1563,54 @@
         "de": "Mandarine"
       },
       {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      },
+      {
         "hex": "#C48B3B",
         "ru": "о́хра",
         "en": "ochre",
         "de": "Ocker"
+      },
+      {
+        "hex": "#F05822",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      },
+      {
+        "hex": "#F05822",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      },
+      {
+        "hex": "#A85B28",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
+        "hex": "#FF7568",
+        "ru": "кора́лловый",
+        "en": "coral",
+        "de": "Korallenrot"
+      },
+      {
+        "hex": "#FBA292",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
       }
     ]
   },
@@ -1034,28 +1642,60 @@
         "de": "Aprikose"
       },
       {
-        "hex": "#DFAF1A",
-        "ru": "золото́й",
-        "en": "gold",
-        "de": "Gold"
-      },
-      {
         "hex": "#F57C00",
         "ru": "ора́нжевый",
         "en": "orange",
         "de": "Orange"
       },
       {
-        "hex": "#FBA292",
-        "ru": "лососёвый",
-        "en": "salmon",
-        "de": "Lachsfarben"
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      },
+      {
+        "hex": "#DFAF1A",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
+        "hex": "#C97500",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#DFAF1A",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
+        "hex": "#C97500",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
       },
       {
         "hex": "#C29B6C",
         "ru": "рыжева́то-кори́чневый",
         "en": "tan",
         "de": "Camel"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
       }
     ]
   },
@@ -1087,22 +1727,54 @@
         "de": "Ocker"
       },
       {
-        "hex": "#C86446",
-        "ru": "террако́товый",
-        "en": "terracotta",
-        "de": "Terrakotta"
+        "hex": "#F57C00",
+        "ru": "ора́нжевый",
+        "en": "orange",
+        "de": "Orange"
+      },
+      {
+        "hex": "#A85B28",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
+        "hex": "#FFA01C",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
+      },
+      {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#A85B28",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
+        "hex": "#FFA01C",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
       },
       {
         "hex": "#A8891D",
         "ru": "горчи́чный",
         "en": "mustard",
         "de": "Senfgelb"
-      },
-      {
-        "hex": "#F57C00",
-        "ru": "ора́нжевый",
-        "en": "orange",
-        "de": "Orange"
       },
       {
         "hex": "#F05822",
@@ -1140,6 +1812,38 @@
         "de": "Mandarine"
       },
       {
+        "hex": "#F57C00",
+        "ru": "ора́нжевый",
+        "en": "orange",
+        "de": "Orange"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#C97500",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
+      },
+      {
         "hex": "#FBA292",
         "ru": "лососёвый",
         "en": "salmon",
@@ -1152,16 +1856,16 @@
         "de": "Gold"
       },
       {
-        "hex": "#C29B6C",
-        "ru": "рыжева́то-кори́чневый",
-        "en": "tan",
-        "de": "Camel"
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
       },
       {
-        "hex": "#F57C00",
-        "ru": "ора́нжевый",
-        "en": "orange",
-        "de": "Orange"
+        "hex": "#F05822",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
       }
     ]
   },
@@ -1187,28 +1891,60 @@
     ],
     "neighbors": [
       {
-        "hex": "#F2C6C2",
-        "ru": "пу́дровый",
-        "en": "blush",
-        "de": "Zartrosa"
-      },
-      {
         "hex": "#D8C6A8",
         "ru": "бе́жевый",
         "en": "beige",
         "de": "Beige"
       },
       {
-        "hex": "#E4D96F",
-        "ru": "соло́менный",
-        "en": "straw",
-        "de": "Strohgelb"
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      },
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
       },
       {
         "hex": "#FBA292",
         "ru": "лососёвый",
         "en": "salmon",
         "de": "Lachsfarben"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
+        "hex": "#FBA292",
+        "ru": "лососёвый",
+        "en": "salmon",
+        "de": "Lachsfarben"
+      },
+      {
+        "hex": "#FFA01C",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
       },
       {
         "hex": "#FFF3B0",
@@ -1240,22 +1976,48 @@
     ],
     "neighbors": [
       {
+        "hex": "#D91616",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
+      },
+      {
         "hex": "#A85B28",
         "ru": "ме́дный",
         "en": "copper",
         "de": "Kupferfarben"
       },
       {
-        "hex": "#A81230",
-        "ru": "вишнёвый",
-        "en": "cherry red",
-        "de": "Kirschrot"
+        "hex": "#7A351E",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
       },
       {
-        "hex": "#D91616",
-        "ru": "кра́сный",
-        "en": "red",
-        "de": "Rot"
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
+        "hex": "#FF2400",
+        "ru": "а́лый",
+        "en": "scarlet",
+        "de": "Scharlachrot"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
+        "hex": "#FF2400",
+        "ru": "а́лый",
+        "en": "scarlet",
+        "de": "Scharlachrot"
       },
       {
         "hex": "#DC143C",
@@ -1264,10 +2026,16 @@
         "de": "Karmesinrot"
       },
       {
-        "hex": "#C86446",
-        "ru": "террако́товый",
-        "en": "terracotta",
-        "de": "Terrakotta"
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#6E472B",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
       }
     ]
   },
@@ -1305,16 +2073,48 @@
         "de": "Terrakotta"
       },
       {
-        "hex": "#8A7262",
-        "ru": "та́уп",
-        "en": "taupe",
-        "de": "Taupe"
+        "hex": "#C97500",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
       },
+      {
+        "hex": "#6E472B",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
+      },
+      {
+        "hex": "#F05822",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#C97500",
         "ru": "янта́рный",
         "en": "amber",
         "de": "Bernsteinfarben"
+      },
+      {
+        "hex": "#6E472B",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
+      },
+      {
+        "hex": "#F05822",
+        "ru": "ки́новарь",
+        "en": "vermilion",
+        "de": "Zinnoberrot"
+      },
+      {
+        "hex": "#8A7262",
+        "ru": "та́уп",
+        "en": "taupe",
+        "de": "Taupe"
       },
       {
         "hex": "#D91616",
@@ -1346,6 +2146,12 @@
     ],
     "neighbors": [
       {
+        "hex": "#DFAF1A",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
         "hex": "#E4D96F",
         "ru": "соло́менный",
         "en": "straw",
@@ -1358,10 +2164,30 @@
         "de": "Zitronengelb"
       },
       {
-        "hex": "#DFAF1A",
-        "ru": "золото́й",
-        "en": "gold",
-        "de": "Gold"
+        "hex": "#FFF3B0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
+      },
+      {
+        "hex": "#FFA01C",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#F7F556",
+        "ru": "лимо́нный",
+        "en": "lemon",
+        "de": "Zitronengelb"
+      },
+      {
+        "hex": "#FFF3B0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
       },
       {
         "hex": "#FFA01C",
@@ -1370,10 +2196,16 @@
         "de": "Mandarine"
       },
       {
-        "hex": "#FFCBA4",
-        "ru": "пе́рсиковый",
-        "en": "peach",
-        "de": "Pfirsichfarben"
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
       }
     ]
   },
@@ -1399,12 +2231,6 @@
     ],
     "neighbors": [
       {
-        "hex": "#FFD200",
-        "ru": "жёлтый",
-        "en": "yellow",
-        "de": "Gelb"
-      },
-      {
         "hex": "#E4D96F",
         "ru": "соло́менный",
         "en": "straw",
@@ -1423,10 +2249,48 @@
         "de": "Creme"
       },
       {
-        "hex": "#98E8B5",
-        "ru": "мя́тный",
-        "en": "mint",
-        "de": "Mintgrün"
+        "hex": "#FFD200",
+        "ru": "жёлтый",
+        "en": "yellow",
+        "de": "Gelb"
+      },
+      {
+        "hex": "#84CC16",
+        "ru": "сала́товый",
+        "en": "lime green",
+        "de": "Limettengrün"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#FFF3B0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
+      },
+      {
+        "hex": "#FFD200",
+        "ru": "жёлтый",
+        "en": "yellow",
+        "de": "Gelb"
+      },
+      {
+        "hex": "#84CC16",
+        "ru": "сала́товый",
+        "en": "lime green",
+        "de": "Limettengrün"
+      },
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
       }
     ]
   },
@@ -1452,16 +2316,54 @@
     ],
     "neighbors": [
       {
+        "hex": "#FFD200",
+        "ru": "жёлтый",
+        "en": "yellow",
+        "de": "Gelb"
+      },
+      {
         "hex": "#FFA01C",
         "ru": "мандари́новый",
         "en": "tangerine",
         "de": "Mandarine"
       },
       {
-        "hex": "#F4A460",
-        "ru": "абрико́совый",
-        "en": "apricot",
-        "de": "Aprikose"
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
+      },
+      {
+        "hex": "#C48B3B",
+        "ru": "о́хра",
+        "en": "ochre",
+        "de": "Ocker"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#FFA01C",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
+      },
+      {
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
       },
       {
         "hex": "#C29B6C",
@@ -1470,16 +2372,10 @@
         "de": "Camel"
       },
       {
-        "hex": "#FFD200",
-        "ru": "жёлтый",
-        "en": "yellow",
-        "de": "Gelb"
-      },
-      {
-        "hex": "#E4D96F",
-        "ru": "соло́менный",
-        "en": "straw",
-        "de": "Strohgelb"
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
       }
     ]
   },
@@ -1511,11 +2407,31 @@
         "de": "Ocker"
       },
       {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#DFAF1A",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
         "hex": "#C97500",
         "ru": "янта́рный",
         "en": "amber",
         "de": "Bernsteinfarben"
-      },
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#A69B6A",
         "ru": "ха́ки",
@@ -1523,10 +2439,22 @@
         "de": "Khaki"
       },
       {
+        "hex": "#DFAF1A",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
         "hex": "#C29B6C",
         "ru": "рыжева́то-кори́чневый",
         "en": "tan",
         "de": "Camel"
+      },
+      {
+        "hex": "#C97500",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
       },
       {
         "hex": "#6B7B2B",
@@ -1576,16 +2504,48 @@
         "de": "Senfgelb"
       },
       {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
+      },
+      {
+        "hex": "#FFA01C",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#F57C00",
+        "ru": "ора́нжевый",
+        "en": "orange",
+        "de": "Orange"
+      },
+      {
+        "hex": "#DFAF1A",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
         "hex": "#A69B6A",
         "ru": "ха́ки",
         "en": "khaki",
         "de": "Khaki"
       },
       {
-        "hex": "#F57C00",
-        "ru": "ора́нжевый",
-        "en": "orange",
-        "de": "Orange"
+        "hex": "#A85B28",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
+        "hex": "#8A7262",
+        "ru": "та́уп",
+        "en": "taupe",
+        "de": "Taupe"
       }
     ]
   },
@@ -1611,34 +2571,66 @@
     ],
     "neighbors": [
       {
-        "hex": "#FFD200",
-        "ru": "жёлтый",
-        "en": "yellow",
-        "de": "Gelb"
-      },
-      {
         "hex": "#F7F556",
         "ru": "лимо́нный",
         "en": "lemon",
         "de": "Zitronengelb"
       },
       {
-        "hex": "#B5D3AA",
-        "ru": "селадо́н",
-        "en": "celadon",
-        "de": "Seladon"
-      },
-      {
-        "hex": "#FFCBA4",
-        "ru": "пе́рсиковый",
-        "en": "peach",
-        "de": "Pfirsichfarben"
-      },
-      {
         "hex": "#FFF3B0",
         "ru": "кре́мовый",
         "en": "cream",
         "de": "Creme"
+      },
+      {
+        "hex": "#FFD200",
+        "ru": "жёлтый",
+        "en": "yellow",
+        "de": "Gelb"
+      },
+      {
+        "hex": "#DFAF1A",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
+        "hex": "#BFFF00",
+        "ru": "шартрёз",
+        "en": "chartreuse",
+        "de": "Chartreuse"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#DFAF1A",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
+        "hex": "#BFFF00",
+        "ru": "шартрёз",
+        "en": "chartreuse",
+        "de": "Chartreuse"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
+      },
+      {
+        "hex": "#84CC16",
+        "ru": "сала́товый",
+        "en": "lime green",
+        "de": "Limettengrün"
       }
     ]
   },
@@ -1664,10 +2656,10 @@
     ],
     "neighbors": [
       {
-        "hex": "#F7F5EC",
-        "ru": "слоно́вая кость",
-        "en": "ivory",
-        "de": "Elfenbein"
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
       },
       {
         "hex": "#F7F556",
@@ -1676,16 +2668,48 @@
         "de": "Zitronengelb"
       },
       {
-        "hex": "#E4D96F",
-        "ru": "соло́менный",
-        "en": "straw",
-        "de": "Strohgelb"
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
       },
       {
-        "hex": "#FFCBA4",
-        "ru": "пе́рсиковый",
-        "en": "peach",
-        "de": "Pfirsichfarben"
+        "hex": "#F7F5EC",
+        "ru": "слоно́вая кость",
+        "en": "ivory",
+        "de": "Elfenbein"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#F7F556",
+        "ru": "лимо́нный",
+        "en": "lemon",
+        "de": "Zitronengelb"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#F7F5EC",
+        "ru": "слоно́вая кость",
+        "en": "ivory",
+        "de": "Elfenbein"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
       },
       {
         "hex": "#FFD200",
@@ -1723,22 +2747,54 @@
         "de": "Zitronengelb"
       },
       {
+        "hex": "#84CC16",
+        "ru": "сала́товый",
+        "en": "lime green",
+        "de": "Limettengrün"
+      },
+      {
         "hex": "#E4D96F",
         "ru": "соло́менный",
         "en": "straw",
         "de": "Strohgelb"
       },
       {
-        "hex": "#FFD200",
-        "ru": "жёлтый",
-        "en": "yellow",
-        "de": "Gelb"
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
       },
+      {
+        "hex": "#FFF3B0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#84CC16",
         "ru": "сала́товый",
         "en": "lime green",
         "de": "Limettengrün"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
+      },
+      {
+        "hex": "#FFD200",
+        "ru": "жёлтый",
+        "en": "yellow",
+        "de": "Gelb"
       },
       {
         "hex": "#98E8B5",
@@ -1770,10 +2826,10 @@
     ],
     "neighbors": [
       {
-        "hex": "#009B72",
-        "ru": "изумру́дный",
-        "en": "emerald",
-        "de": "Smaragdgrün"
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
       },
       {
         "hex": "#2E8B57",
@@ -1782,16 +2838,48 @@
         "de": "Seegrün"
       },
       {
-        "hex": "#5CA48E",
-        "ru": "нефри́товый",
-        "en": "jade",
-        "de": "Jadegrün"
+        "hex": "#84CC16",
+        "ru": "сала́товый",
+        "en": "lime green",
+        "de": "Limettengrün"
+      },
+      {
+        "hex": "#009B72",
+        "ru": "изумру́дный",
+        "en": "emerald",
+        "de": "Smaragdgrün"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
+      },
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
       },
       {
         "hex": "#84CC16",
         "ru": "сала́товый",
         "en": "lime green",
         "de": "Limettengrün"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
       },
       {
         "hex": "#6B7B2B",
@@ -1829,16 +2917,16 @@
         "de": "Pistaziengrün"
       },
       {
+        "hex": "#BFFF00",
+        "ru": "шартрёз",
+        "en": "chartreuse",
+        "de": "Chartreuse"
+      },
+      {
         "hex": "#38A832",
         "ru": "зелёный",
         "en": "green",
         "de": "Grün"
-      },
-      {
-        "hex": "#DFAF1A",
-        "ru": "золото́й",
-        "en": "gold",
-        "de": "Gold"
       },
       {
         "hex": "#E4D96F",
@@ -1847,10 +2935,42 @@
         "de": "Strohgelb"
       },
       {
-        "hex": "#9CAF88",
-        "ru": "шалфе́йный",
-        "en": "sage",
-        "de": "Salbeigrün"
+        "hex": "#F7F556",
+        "ru": "лимо́нный",
+        "en": "lemon",
+        "de": "Zitronengelb"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#BFFF00",
+        "ru": "шартрёз",
+        "en": "chartreuse",
+        "de": "Chartreuse"
+      },
+      {
+        "hex": "#38A832",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
       }
     ]
   },
@@ -1900,10 +3020,42 @@
         "de": "Petrol"
       },
       {
-        "hex": "#6B7B2B",
-        "ru": "оли́вковый",
-        "en": "olive",
-        "de": "Olivgrün"
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#38A832",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      },
+      {
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      },
+      {
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
+      },
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
       }
     ]
   },
@@ -1941,10 +3093,30 @@
         "de": "Seegrün"
       },
       {
-        "hex": "#8A7262",
-        "ru": "та́уп",
-        "en": "taupe",
-        "de": "Taupe"
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
       },
       {
         "hex": "#226B3A",
@@ -1953,10 +3125,22 @@
         "de": "Waldgrün"
       },
       {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
         "hex": "#A8891D",
         "ru": "горчи́чный",
         "en": "mustard",
         "de": "Senfgelb"
+      },
+      {
+        "hex": "#38A832",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
       }
     ]
   },
@@ -1982,16 +3166,10 @@
     ],
     "neighbors": [
       {
-        "hex": "#A69B6A",
-        "ru": "ха́ки",
-        "en": "khaki",
-        "de": "Khaki"
-      },
-      {
-        "hex": "#C29B6C",
-        "ru": "рыжева́то-кори́чневый",
-        "en": "tan",
-        "de": "Camel"
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
       },
       {
         "hex": "#93C572",
@@ -2000,16 +3178,54 @@
         "de": "Pistaziengrün"
       },
       {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
         "hex": "#5CA48E",
         "ru": "нефри́товый",
         "en": "jade",
         "de": "Jadegrün"
       },
       {
-        "hex": "#B5D3AA",
-        "ru": "селадо́н",
-        "en": "celadon",
-        "de": "Seladon"
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#38A832",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      },
+      {
+        "hex": "#84CC16",
+        "ru": "сала́товый",
+        "en": "lime green",
+        "de": "Limettengrün"
       }
     ]
   },
@@ -2041,28 +3257,60 @@
         "de": "Seladon"
       },
       {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
+      },
+      {
         "hex": "#40E0D0",
         "ru": "бирюзо́вый",
         "en": "turquoise",
         "de": "Türkis"
       },
       {
-        "hex": "#7AE8F0",
-        "ru": "аквамари́новый",
-        "en": "aquamarine",
-        "de": "Aquamarin"
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
       },
       {
-        "hex": "#E4D96F",
-        "ru": "соло́менный",
-        "en": "straw",
-        "de": "Strohgelb"
-      },
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#93C572",
         "ru": "фиста́шковый",
         "en": "pistachio",
         "de": "Pistaziengrün"
+      },
+      {
+        "hex": "#40E0D0",
+        "ru": "бирюзо́вый",
+        "en": "turquoise",
+        "de": "Türkis"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
+      },
+      {
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#84CC16",
+        "ru": "сала́товый",
+        "en": "lime green",
+        "de": "Limettengrün"
       }
     ]
   },
@@ -2100,11 +3348,25 @@
         "de": "Seegrün"
       },
       {
+        "hex": "#1B4D3E",
+        "ru": "хво́йный",
+        "en": "pine green",
+        "de": "Tannengrün"
+      },
+      {
         "hex": "#6B7B2B",
         "ru": "оли́вковый",
         "en": "olive",
         "de": "Olivgrün"
       },
+      {
+        "hex": "#009B72",
+        "ru": "изумру́дный",
+        "en": "emerald",
+        "de": "Smaragdgrün"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#1B4D3E",
         "ru": "хво́йный",
@@ -2112,10 +3374,28 @@
         "de": "Tannengrün"
       },
       {
+        "hex": "#6B7B2B",
+        "ru": "оли́вковый",
+        "en": "olive",
+        "de": "Olivgrün"
+      },
+      {
+        "hex": "#009B72",
+        "ru": "изумру́дный",
+        "en": "emerald",
+        "de": "Smaragdgrün"
+      },
+      {
         "hex": "#008080",
         "ru": "цвет морско́й волны́",
         "en": "teal",
         "de": "Petrol"
+      },
+      {
+        "hex": "#38A832",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
       }
     ]
   },
@@ -2141,11 +3421,37 @@
     ],
     "neighbors": [
       {
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
+      },
+      {
+        "hex": "#556B2F",
+        "ru": "боло́тный",
+        "en": "moss green",
+        "de": "Moosgrün"
+      },
+      {
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      },
+      {
         "hex": "#36393F",
         "ru": "антраци́товый",
         "en": "charcoal",
         "de": "Anthrazit"
       },
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#226B3A",
         "ru": "лесно́й зелёный",
@@ -2153,22 +3459,28 @@
         "de": "Waldgrün"
       },
       {
-        "hex": "#4A2C2A",
-        "ru": "шокола́дный",
-        "en": "chocolate",
-        "de": "Schokoladenbraun"
-      },
-      {
-        "hex": "#6E472B",
-        "ru": "кори́чневый",
-        "en": "brown",
-        "de": "Braun"
-      },
-      {
         "hex": "#556B2F",
         "ru": "боло́тный",
         "en": "moss green",
         "de": "Moosgrün"
+      },
+      {
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      },
+      {
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
+      },
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
       }
     ]
   },
@@ -2194,16 +3506,16 @@
     ],
     "neighbors": [
       {
-        "hex": "#226B3A",
-        "ru": "лесно́й зелёный",
-        "en": "forest green",
-        "de": "Waldgrün"
-      },
-      {
         "hex": "#6B7B2B",
         "ru": "оли́вковый",
         "en": "olive",
         "de": "Olivgrün"
+      },
+      {
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
       },
       {
         "hex": "#2E8B57",
@@ -2212,16 +3524,48 @@
         "de": "Seegrün"
       },
       {
-        "hex": "#6E472B",
-        "ru": "кори́чневый",
-        "en": "brown",
-        "de": "Braun"
+        "hex": "#1B4D3E",
+        "ru": "хво́йный",
+        "en": "pine green",
+        "de": "Tannengrün"
       },
       {
-        "hex": "#008080",
-        "ru": "цвет морско́й волны́",
-        "en": "teal",
-        "de": "Petrol"
+        "hex": "#009B72",
+        "ru": "изумру́дный",
+        "en": "emerald",
+        "de": "Smaragdgrün"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
+        "hex": "#1B4D3E",
+        "ru": "хво́йный",
+        "en": "pine green",
+        "de": "Tannengrün"
+      },
+      {
+        "hex": "#38A832",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#808080",
+        "ru": "се́рый",
+        "en": "gray",
+        "de": "Grau"
       }
     ]
   },
@@ -2259,11 +3603,25 @@
         "de": "Salbeigrün"
       },
       {
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
+      },
+      {
         "hex": "#C48B3B",
         "ru": "о́хра",
         "en": "ochre",
         "de": "Ocker"
       },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#A8891D",
         "ru": "горчи́чный",
@@ -2271,10 +3629,28 @@
         "de": "Senfgelb"
       },
       {
-        "hex": "#5CA48E",
-        "ru": "нефри́товый",
-        "en": "jade",
-        "de": "Jadegrün"
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#6B7B2B",
+        "ru": "оли́вковый",
+        "en": "olive",
+        "de": "Olivgrün"
+      },
+      {
+        "hex": "#DFAF1A",
+        "ru": "золото́й",
+        "en": "gold",
+        "de": "Gold"
+      },
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
       }
     ]
   },
@@ -2306,28 +3682,60 @@
         "de": "Smaragdgrün"
       },
       {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
         "hex": "#9CAF88",
         "ru": "шалфе́йный",
         "en": "sage",
         "de": "Salbeigrün"
       },
       {
-        "hex": "#A69B6A",
-        "ru": "ха́ки",
-        "en": "khaki",
-        "de": "Khaki"
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
       },
       {
-        "hex": "#808080",
-        "ru": "се́рый",
-        "en": "gray",
-        "de": "Grau"
-      },
+        "hex": "#40E0D0",
+        "ru": "бирюзо́вый",
+        "en": "turquoise",
+        "de": "Türkis"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#2E8B57",
         "ru": "морско́й зелёный",
         "en": "sea green",
         "de": "Seegrün"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
+      },
+      {
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      },
+      {
+        "hex": "#40E0D0",
+        "ru": "бирюзо́вый",
+        "en": "turquoise",
+        "de": "Türkis"
+      },
+      {
+        "hex": "#93C572",
+        "ru": "фиста́шковый",
+        "en": "pistachio",
+        "de": "Pistaziengrün"
       }
     ]
   },
@@ -2353,12 +3761,6 @@
     ],
     "neighbors": [
       {
-        "hex": "#9CAF88",
-        "ru": "шалфе́йный",
-        "en": "sage",
-        "de": "Salbeigrün"
-      },
-      {
         "hex": "#84CC16",
         "ru": "сала́товый",
         "en": "lime green",
@@ -2371,16 +3773,54 @@
         "de": "Seladon"
       },
       {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
+      },
+      {
         "hex": "#98E8B5",
         "ru": "мя́тный",
         "en": "mint",
         "de": "Mintgrün"
       },
       {
-        "hex": "#DFAF1A",
-        "ru": "золото́й",
-        "en": "gold",
-        "de": "Gold"
+        "hex": "#38A832",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      },
+      {
+        "hex": "#38A832",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      },
+      {
+        "hex": "#E4D96F",
+        "ru": "соло́менный",
+        "en": "straw",
+        "de": "Strohgelb"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#BFFF00",
+        "ru": "шартрёз",
+        "en": "chartreuse",
+        "de": "Chartreuse"
       }
     ]
   },
@@ -2418,22 +3858,54 @@
         "de": "Mintgrün"
       },
       {
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
         "hex": "#B5D3AA",
         "ru": "селадо́н",
         "en": "celadon",
         "de": "Seladon"
       },
       {
-        "hex": "#6EC6FF",
-        "ru": "голубо́й",
-        "en": "sky blue",
-        "de": "Himmelblau"
+        "hex": "#009B72",
+        "ru": "изумру́дный",
+        "en": "emerald",
+        "de": "Smaragdgrün"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      },
+      {
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
       },
       {
         "hex": "#93C572",
         "ru": "фиста́шковый",
         "en": "pistachio",
         "de": "Pistaziengrün"
+      },
+      {
+        "hex": "#00B7EB",
+        "ru": "циа́н",
+        "en": "cyan",
+        "de": "Cyan"
       }
     ]
   },
@@ -2459,16 +3931,10 @@
     ],
     "neighbors": [
       {
-        "hex": "#2E8B57",
-        "ru": "морско́й зелёный",
-        "en": "sea green",
-        "de": "Seegrün"
-      },
-      {
-        "hex": "#5E6D8C",
-        "ru": "гри́фельно-си́ний",
-        "en": "slate blue",
-        "de": "Schieferblau"
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
       },
       {
         "hex": "#009B72",
@@ -2477,16 +3943,54 @@
         "de": "Smaragdgrün"
       },
       {
-        "hex": "#4682B4",
-        "ru": "стально́й си́ний",
-        "en": "steel blue",
-        "de": "Stahlblau"
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
+        "hex": "#1B4D3E",
+        "ru": "хво́йный",
+        "en": "pine green",
+        "de": "Tannengrün"
       },
       {
         "hex": "#226B3A",
         "ru": "лесно́й зелёный",
         "en": "forest green",
         "de": "Waldgrün"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#2E8B57",
+        "ru": "морско́й зелёный",
+        "en": "sea green",
+        "de": "Seegrün"
+      },
+      {
+        "hex": "#1B4D3E",
+        "ru": "хво́йный",
+        "en": "pine green",
+        "de": "Tannengrün"
+      },
+      {
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
       }
     ]
   },
@@ -2518,28 +4022,60 @@
         "de": "Himmelblau"
       },
       {
+        "hex": "#7AE8F0",
+        "ru": "аквамари́новый",
+        "en": "aquamarine",
+        "de": "Aquamarin"
+      },
+      {
         "hex": "#6495ED",
         "ru": "василько́вый",
         "en": "cornflower blue",
         "de": "Kornblumenblau"
       },
       {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
+        "hex": "#007FFF",
+        "ru": "лазу́рный",
+        "en": "azure",
+        "de": "Azurblau"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#7AE8F0",
+        "ru": "аквамари́новый",
+        "en": "aquamarine",
+        "de": "Aquamarin"
+      },
+      {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      },
+      {
         "hex": "#9FA8F8",
         "ru": "барви́нковый",
         "en": "periwinkle",
         "de": "Immergrünblau"
-      },
-      {
-        "hex": "#5CA48E",
-        "ru": "нефри́товый",
-        "en": "jade",
-        "de": "Jadegrün"
-      },
-      {
-        "hex": "#40E0D0",
-        "ru": "бирюзо́вый",
-        "en": "turquoise",
-        "de": "Türkis"
       }
     ]
   },
@@ -2571,17 +4107,31 @@
         "de": "Türkis"
       },
       {
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
+      },
+      {
+        "hex": "#00B7EB",
+        "ru": "циа́н",
+        "en": "cyan",
+        "de": "Cyan"
+      },
+      {
         "hex": "#98E8B5",
         "ru": "мя́тный",
         "en": "mint",
         "de": "Mintgrün"
       },
       {
-        "hex": "#B5D3AA",
-        "ru": "селадо́н",
-        "en": "celadon",
-        "de": "Seladon"
-      },
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#6EC6FF",
         "ru": "голубо́й",
@@ -2589,10 +4139,28 @@
         "de": "Himmelblau"
       },
       {
+        "hex": "#98E8B5",
+        "ru": "мя́тный",
+        "en": "mint",
+        "de": "Mintgrün"
+      },
+      {
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
         "hex": "#C0C5CE",
         "ru": "серебри́стый",
         "en": "silver",
         "de": "Silber"
+      },
+      {
+        "hex": "#F7F5EC",
+        "ru": "слоно́вая кость",
+        "en": "ivory",
+        "de": "Elfenbein"
       }
     ]
   },
@@ -2624,16 +4192,42 @@
         "de": "Smaragdgrün"
       },
       {
-        "hex": "#6B7B2B",
-        "ru": "оли́вковый",
-        "en": "olive",
-        "de": "Olivgrün"
+        "hex": "#226B3A",
+        "ru": "лесно́й зелёный",
+        "en": "forest green",
+        "de": "Waldgrün"
       },
       {
-        "hex": "#008080",
-        "ru": "цвет морско́й волны́",
-        "en": "teal",
-        "de": "Petrol"
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#38A832",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
+      },
+      {
+        "hex": "#556B2F",
+        "ru": "боло́тный",
+        "en": "moss green",
+        "de": "Moosgrün"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#38A832",
+        "ru": "зелёный",
+        "en": "green",
+        "de": "Grün"
       },
       {
         "hex": "#556B2F",
@@ -2642,10 +4236,16 @@
         "de": "Moosgrün"
       },
       {
-        "hex": "#226B3A",
-        "ru": "лесно́й зелёный",
-        "en": "forest green",
-        "de": "Waldgrün"
+        "hex": "#008080",
+        "ru": "цвет морско́й волны́",
+        "en": "teal",
+        "de": "Petrol"
+      },
+      {
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
       }
     ]
   },
@@ -2671,22 +4271,16 @@
     ],
     "neighbors": [
       {
-        "hex": "#D8C6A8",
-        "ru": "бе́жевый",
-        "en": "beige",
-        "de": "Beige"
-      },
-      {
         "hex": "#98E8B5",
         "ru": "мя́тный",
         "en": "mint",
         "de": "Mintgrün"
       },
       {
-        "hex": "#C0C5CE",
-        "ru": "серебри́стый",
-        "en": "silver",
-        "de": "Silber"
+        "hex": "#9CAF88",
+        "ru": "шалфе́йный",
+        "en": "sage",
+        "de": "Salbeigrün"
       },
       {
         "hex": "#93C572",
@@ -2695,10 +4289,48 @@
         "de": "Pistaziengrün"
       },
       {
-        "hex": "#E4D96F",
-        "ru": "соло́менный",
-        "en": "straw",
-        "de": "Strohgelb"
+        "hex": "#FFF3B0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#FFF3B0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#5CA48E",
+        "ru": "нефри́товый",
+        "en": "jade",
+        "de": "Jadegrün"
+      },
+      {
+        "hex": "#F7F5EC",
+        "ru": "слоно́вая кость",
+        "en": "ivory",
+        "de": "Elfenbein"
+      },
+      {
+        "hex": "#40E0D0",
+        "ru": "бирюзо́вый",
+        "en": "turquoise",
+        "de": "Türkis"
       }
     ]
   },
@@ -2736,10 +4368,36 @@
         "de": "Kobaltblau"
       },
       {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
         "hex": "#007FFF",
         "ru": "лазу́рный",
         "en": "azure",
         "de": "Azurblau"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
       },
       {
         "hex": "#521CB0",
@@ -2748,10 +4406,16 @@
         "de": "Violett"
       },
       {
-        "hex": "#4682B4",
-        "ru": "стально́й си́ний",
-        "en": "steel blue",
-        "de": "Stahlblau"
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       }
     ]
   },
@@ -2783,6 +4447,12 @@
         "de": "Cyan"
       },
       {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
         "hex": "#9FA8F8",
         "ru": "барви́нковый",
         "en": "periwinkle",
@@ -2795,16 +4465,42 @@
         "de": "Aquamarin"
       },
       {
-        "hex": "#B5A6E8",
-        "ru": "лава́ндовый",
-        "en": "lavender",
-        "de": "Lavendel"
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      },
+      {
+        "hex": "#7AE8F0",
+        "ru": "аквамари́новый",
+        "en": "aquamarine",
+        "de": "Aquamarin"
       },
       {
         "hex": "#C0C5CE",
         "ru": "серебри́стый",
         "en": "silver",
         "de": "Silber"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
       }
     ]
   },
@@ -2836,10 +4532,42 @@
         "de": "Indigo"
       },
       {
+        "hex": "#003B99",
+        "ru": "ко́бальтовый",
+        "en": "cobalt blue",
+        "de": "Kobaltblau"
+      },
+      {
         "hex": "#36393F",
         "ru": "антраци́товый",
         "en": "charcoal",
         "de": "Anthrazit"
+      },
+      {
+        "hex": "#521CB0",
+        "ru": "тёмно-фиоле́товый",
+        "en": "violet",
+        "de": "Violett"
+      },
+      {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
+      },
+      {
+        "hex": "#521CB0",
+        "ru": "тёмно-фиоле́товый",
+        "en": "violet",
+        "de": "Violett"
       },
       {
         "hex": "#4A1942",
@@ -2848,16 +4576,16 @@
         "de": "Aubergine"
       },
       {
-        "hex": "#003B99",
-        "ru": "ко́бальтовый",
-        "en": "cobalt blue",
-        "de": "Kobaltblau"
+        "hex": "#1854D6",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
       },
       {
-        "hex": "#4A2C2A",
-        "ru": "шокола́дный",
-        "en": "chocolate",
-        "de": "Schokoladenbraun"
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
       }
     ]
   },
@@ -2889,6 +4617,12 @@
         "de": "Azurblau"
       },
       {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
         "hex": "#1854D6",
         "ru": "си́ний",
         "en": "blue",
@@ -2901,16 +4635,42 @@
         "de": "Kornblumenblau"
       },
       {
-        "hex": "#4682B4",
-        "ru": "стально́й си́ний",
-        "en": "steel blue",
-        "de": "Stahlblau"
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
       },
       {
         "hex": "#9966CC",
         "ru": "амети́стовый",
         "en": "amethyst",
         "de": "Amethyst"
+      },
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      },
+      {
+        "hex": "#003B99",
+        "ru": "ко́бальтовый",
+        "en": "cobalt blue",
+        "de": "Kobaltblau"
       }
     ]
   },
@@ -2936,18 +4696,6 @@
     ],
     "neighbors": [
       {
-        "hex": "#3B2874",
-        "ru": "инди́го",
-        "en": "indigo",
-        "de": "Indigo"
-      },
-      {
-        "hex": "#521CB0",
-        "ru": "тёмно-фиоле́товый",
-        "en": "violet",
-        "de": "Violett"
-      },
-      {
         "hex": "#1B2A59",
         "ru": "тёмно-си́ний",
         "en": "navy blue",
@@ -2960,10 +4708,54 @@
         "de": "Blau"
       },
       {
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
+      },
+      {
+        "hex": "#521CB0",
+        "ru": "тёмно-фиоле́товый",
+        "en": "violet",
+        "de": "Violett"
+      },
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#521CB0",
+        "ru": "тёмно-фиоле́товый",
+        "en": "violet",
+        "de": "Violett"
+      },
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
         "hex": "#36393F",
         "ru": "антраци́товый",
         "en": "charcoal",
         "de": "Anthrazit"
+      },
+      {
+        "hex": "#4A6FF0",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      },
+      {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
       }
     ]
   },
@@ -2989,6 +4781,12 @@
     ],
     "neighbors": [
       {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
         "hex": "#4A6FF0",
         "ru": "короле́вский си́ний",
         "en": "royal blue",
@@ -3001,11 +4799,19 @@
         "de": "Kornblumenblau"
       },
       {
-        "hex": "#4682B4",
-        "ru": "стально́й си́ний",
-        "en": "steel blue",
-        "de": "Stahlblau"
+        "hex": "#1854D6",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
       },
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#1854D6",
         "ru": "си́ний",
@@ -3013,10 +4819,28 @@
         "de": "Blau"
       },
       {
-        "hex": "#00B7EB",
-        "ru": "циа́н",
-        "en": "cyan",
-        "de": "Cyan"
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      },
+      {
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       }
     ]
   },
@@ -3048,6 +4872,12 @@
         "de": "Marineblau"
       },
       {
+        "hex": "#521CB0",
+        "ru": "тёмно-фиоле́товый",
+        "en": "violet",
+        "de": "Violett"
+      },
+      {
         "hex": "#003B99",
         "ru": "ко́бальтовый",
         "en": "cobalt blue",
@@ -3060,16 +4890,42 @@
         "de": "Aubergine"
       },
       {
-        "hex": "#521CB0",
-        "ru": "тёмно-фиоле́товый",
-        "en": "violet",
-        "de": "Violett"
+        "hex": "#8424D6",
+        "ru": "фиоле́товый",
+        "en": "purple",
+        "de": "Lila"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
+      },
+      {
+        "hex": "#8424D6",
+        "ru": "фиоле́товый",
+        "en": "purple",
+        "de": "Lila"
       },
       {
         "hex": "#36393F",
         "ru": "антраци́товый",
         "en": "charcoal",
         "de": "Anthrazit"
+      },
+      {
+        "hex": "#1854D6",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
+        "hex": "#673147",
+        "ru": "сли́вовый",
+        "en": "plum",
+        "de": "Pflaume"
       }
     ]
   },
@@ -3095,22 +4951,10 @@
     ],
     "neighbors": [
       {
-        "hex": "#9FA8F8",
-        "ru": "барви́нковый",
-        "en": "periwinkle",
-        "de": "Immergrünblau"
-      },
-      {
         "hex": "#007FFF",
         "ru": "лазу́рный",
         "en": "azure",
         "de": "Azurblau"
-      },
-      {
-        "hex": "#00B7EB",
-        "ru": "циа́н",
-        "en": "cyan",
-        "de": "Cyan"
       },
       {
         "hex": "#4682B4",
@@ -3119,10 +4963,54 @@
         "de": "Stahlblau"
       },
       {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      },
+      {
         "hex": "#4A6FF0",
         "ru": "короле́вский си́ний",
         "en": "royal blue",
         "de": "Königsblau"
+      },
+      {
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#4A6FF0",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      },
+      {
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      },
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       }
     ]
   },
@@ -3148,22 +5036,10 @@
     ],
     "neighbors": [
       {
-        "hex": "#5E6D8C",
-        "ru": "гри́фельно-си́ний",
-        "en": "slate blue",
-        "de": "Schieferblau"
-      },
-      {
-        "hex": "#008080",
-        "ru": "цвет морско́й волны́",
-        "en": "teal",
-        "de": "Petrol"
-      },
-      {
-        "hex": "#808080",
-        "ru": "се́рый",
-        "en": "gray",
-        "de": "Grau"
+        "hex": "#007FFF",
+        "ru": "лазу́рный",
+        "en": "azure",
+        "de": "Azurblau"
       },
       {
         "hex": "#6495ED",
@@ -3176,6 +5052,50 @@
         "ru": "короле́вский си́ний",
         "en": "royal blue",
         "de": "Königsblau"
+      },
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#1854D6",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#1854D6",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
+        "hex": "#00B7EB",
+        "ru": "циа́н",
+        "en": "cyan",
+        "de": "Cyan"
+      },
+      {
+        "hex": "#808080",
+        "ru": "се́рый",
+        "en": "gray",
+        "de": "Grau"
+      },
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
       }
     ]
   },
@@ -3207,10 +5127,10 @@
         "de": "Lavendel"
       },
       {
-        "hex": "#C8A2C8",
-        "ru": "сире́невый",
-        "en": "lilac",
-        "de": "Flieder"
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
       },
       {
         "hex": "#6EC6FF",
@@ -3219,16 +5139,48 @@
         "de": "Himmelblau"
       },
       {
-        "hex": "#6495ED",
-        "ru": "василько́вый",
-        "en": "cornflower blue",
-        "de": "Kornblumenblau"
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
       },
       {
-        "hex": "#00B7EB",
-        "ru": "циа́н",
-        "en": "cyan",
-        "de": "Cyan"
+        "hex": "#C8A2C8",
+        "ru": "сире́невый",
+        "en": "lilac",
+        "de": "Flieder"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      },
+      {
+        "hex": "#C8A2C8",
+        "ru": "сире́невый",
+        "en": "lilac",
+        "de": "Flieder"
+      },
+      {
+        "hex": "#007FFF",
+        "ru": "лазу́рный",
+        "en": "azure",
+        "de": "Azurblau"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       }
     ]
   },
@@ -3260,28 +5212,60 @@
         "de": "Stahlblau"
       },
       {
+        "hex": "#4A6FF0",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      },
+      {
+        "hex": "#1854D6",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
         "hex": "#808080",
         "ru": "се́рый",
         "en": "gray",
         "de": "Grau"
       },
       {
-        "hex": "#008080",
-        "ru": "цвет морско́й волны́",
-        "en": "teal",
-        "de": "Petrol"
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
       },
       {
-        "hex": "#8A7262",
-        "ru": "та́уп",
-        "en": "taupe",
-        "de": "Taupe"
+        "hex": "#4A6FF0",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
       },
       {
-        "hex": "#556B2F",
-        "ru": "боло́тный",
-        "en": "moss green",
-        "de": "Moosgrün"
+        "hex": "#1854D6",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
+        "hex": "#808080",
+        "ru": "се́рый",
+        "en": "gray",
+        "de": "Grau"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       }
     ]
   },
@@ -3325,16 +5309,48 @@
         "de": "Blau"
       },
       {
-        "hex": "#4A6FF0",
-        "ru": "короле́вский си́ний",
-        "en": "royal blue",
-        "de": "Königsblau"
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
       },
       {
         "hex": "#003B99",
         "ru": "ко́бальтовый",
         "en": "cobalt blue",
         "de": "Kobaltblau"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
+      },
+      {
+        "hex": "#1854D6",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
+      },
+      {
+        "hex": "#003B99",
+        "ru": "ко́бальтовый",
+        "en": "cobalt blue",
+        "de": "Kobaltblau"
+      },
+      {
+        "hex": "#4A6FF0",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
       }
     ]
   },
@@ -3360,6 +5376,12 @@
     ],
     "neighbors": [
       {
+        "hex": "#8424D6",
+        "ru": "фиоле́товый",
+        "en": "purple",
+        "de": "Lila"
+      },
+      {
         "hex": "#3B2874",
         "ru": "инди́го",
         "en": "indigo",
@@ -3372,10 +5394,24 @@
         "de": "Kobaltblau"
       },
       {
-        "hex": "#8424D6",
-        "ru": "фиоле́товый",
-        "en": "purple",
-        "de": "Lila"
+        "hex": "#1854D6",
+        "ru": "си́ний",
+        "en": "blue",
+        "de": "Blau"
+      },
+      {
+        "hex": "#1B2A59",
+        "ru": "тёмно-си́ний",
+        "en": "navy blue",
+        "de": "Marineblau"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#003B99",
+        "ru": "ко́бальтовый",
+        "en": "cobalt blue",
+        "de": "Kobaltblau"
       },
       {
         "hex": "#1854D6",
@@ -3388,6 +5424,18 @@
         "ru": "тёмно-си́ний",
         "en": "navy blue",
         "de": "Marineblau"
+      },
+      {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       }
     ]
   },
@@ -3413,10 +5461,10 @@
     ],
     "neighbors": [
       {
-        "hex": "#B5A6E8",
-        "ru": "лава́ндовый",
-        "en": "lavender",
-        "de": "Lavendel"
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
       },
       {
         "hex": "#F49AC2",
@@ -3425,22 +5473,54 @@
         "de": "Rosa"
       },
       {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      },
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      },
+      {
         "hex": "#9FA8F8",
         "ru": "барви́нковый",
         "en": "periwinkle",
         "de": "Immergrünblau"
       },
       {
-        "hex": "#B784A7",
-        "ru": "ро́зово-лило́вый",
-        "en": "mauve",
-        "de": "Mauve"
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
       },
       {
         "hex": "#C0C5CE",
         "ru": "серебри́стый",
         "en": "silver",
         "de": "Silber"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       }
     ]
   },
@@ -3478,16 +5558,48 @@
         "de": "Flieder"
       },
       {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
         "hex": "#C0C5CE",
         "ru": "серебри́стый",
         "en": "silver",
         "de": "Silber"
       },
       {
-        "hex": "#6EC6FF",
-        "ru": "голубо́й",
-        "en": "sky blue",
-        "de": "Himmelblau"
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      },
+      {
+        "hex": "#6495ED",
+        "ru": "василько́вый",
+        "en": "cornflower blue",
+        "de": "Kornblumenblau"
+      },
+      {
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       },
       {
         "hex": "#F49AC2",
@@ -3519,16 +5631,16 @@
     ],
     "neighbors": [
       {
+        "hex": "#4A1942",
+        "ru": "баклажа́новый",
+        "en": "aubergine",
+        "de": "Aubergine"
+      },
+      {
         "hex": "#75002D",
         "ru": "бордо́вый",
         "en": "burgundy",
         "de": "Bordeauxrot"
-      },
-      {
-        "hex": "#7A351E",
-        "ru": "кашта́новый",
-        "en": "chestnut",
-        "de": "Kastanienbraun"
       },
       {
         "hex": "#4A2C2A",
@@ -3543,10 +5655,42 @@
         "de": "Kastanienrot"
       },
       {
-        "hex": "#6E472B",
-        "ru": "кори́чневый",
-        "en": "brown",
-        "de": "Braun"
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#5E1D15",
+        "ru": "тёмно-бордо́вый",
+        "en": "maroon",
+        "de": "Kastanienrot"
+      },
+      {
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#C72C68",
+        "ru": "я́годно-ро́зовый",
+        "en": "raspberry",
+        "de": "Himbeerrot"
+      },
+      {
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
+      },
+      {
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
       }
     ]
   },
@@ -3572,28 +5716,60 @@
     ],
     "neighbors": [
       {
-        "hex": "#4A2C2A",
-        "ru": "шокола́дный",
-        "en": "chocolate",
-        "de": "Schokoladenbraun"
-      },
-      {
         "hex": "#673147",
         "ru": "сли́вовый",
         "en": "plum",
         "de": "Pflaume"
       },
       {
-        "hex": "#5E1D15",
-        "ru": "тёмно-бордо́вый",
-        "en": "maroon",
-        "de": "Kastanienrot"
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
       },
+      {
+        "hex": "#75002D",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#1B2A59",
+        "ru": "тёмно-си́ний",
+        "en": "navy blue",
+        "de": "Marineblau"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#3B2874",
         "ru": "инди́го",
         "en": "indigo",
         "de": "Indigo"
+      },
+      {
+        "hex": "#75002D",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#521CB0",
+        "ru": "тёмно-фиоле́товый",
+        "en": "violet",
+        "de": "Violett"
       },
       {
         "hex": "#36393F",
@@ -3625,22 +5801,54 @@
     ],
     "neighbors": [
       {
-        "hex": "#C08081",
-        "ru": "пы́льная ро́за",
-        "en": "dusty rose",
-        "de": "Altrosa"
-      },
-      {
         "hex": "#C8A2C8",
         "ru": "сире́невый",
         "en": "lilac",
         "de": "Flieder"
       },
       {
-        "hex": "#808080",
-        "ru": "се́рый",
-        "en": "gray",
-        "de": "Grau"
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#F49AC2",
+        "ru": "ро́зовый",
+        "en": "pink",
+        "de": "Rosa"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      },
+      {
+        "hex": "#E35D7A",
+        "ru": "ро́зово-кра́сный",
+        "en": "rose",
+        "de": "Rosé"
       },
       {
         "hex": "#B5A6E8",
@@ -3649,10 +5857,10 @@
         "de": "Lavendel"
       },
       {
-        "hex": "#E35D7A",
-        "ru": "ро́зово-кра́сный",
-        "en": "rose",
-        "de": "Rosé"
+        "hex": "#9966CC",
+        "ru": "амети́стовый",
+        "en": "amethyst",
+        "de": "Amethyst"
       }
     ]
   },
@@ -3678,10 +5886,10 @@
     ],
     "neighbors": [
       {
-        "hex": "#B784A7",
-        "ru": "ро́зово-лило́вый",
-        "en": "mauve",
-        "de": "Mauve"
+        "hex": "#8424D6",
+        "ru": "фиоле́товый",
+        "en": "purple",
+        "de": "Lila"
       },
       {
         "hex": "#4A6FF0",
@@ -3690,11 +5898,25 @@
         "de": "Königsblau"
       },
       {
-        "hex": "#6495ED",
-        "ru": "василько́вый",
-        "en": "cornflower blue",
-        "de": "Kornblumenblau"
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
       },
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#8424D6",
         "ru": "фиоле́товый",
@@ -3702,10 +5924,28 @@
         "de": "Lila"
       },
       {
-        "hex": "#4682B4",
-        "ru": "стально́й си́ний",
-        "en": "steel blue",
-        "de": "Stahlblau"
+        "hex": "#4A6FF0",
+        "ru": "короле́вский си́ний",
+        "en": "royal blue",
+        "de": "Königsblau"
+      },
+      {
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#B784A7",
+        "ru": "ро́зово-лило́вый",
+        "en": "mauve",
+        "de": "Mauve"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
       }
     ]
   },
@@ -3737,16 +5977,16 @@
         "de": "Kastanienbraun"
       },
       {
-        "hex": "#673147",
-        "ru": "сли́вовый",
-        "en": "plum",
-        "de": "Pflaume"
+        "hex": "#A85B28",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
       },
       {
-        "hex": "#556B2F",
-        "ru": "боло́тный",
-        "en": "moss green",
-        "de": "Moosgrün"
+        "hex": "#5E1D15",
+        "ru": "тёмно-бордо́вый",
+        "en": "maroon",
+        "de": "Kastanienrot"
       },
       {
         "hex": "#4A2C2A",
@@ -3755,10 +5995,42 @@
         "de": "Schokoladenbraun"
       },
       {
+        "hex": "#8A7262",
+        "ru": "та́уп",
+        "en": "taupe",
+        "de": "Taupe"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#A85B28",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
         "hex": "#5E1D15",
         "ru": "тёмно-бордо́вый",
         "en": "maroon",
         "de": "Kastanienrot"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#8A7262",
+        "ru": "та́уп",
+        "en": "taupe",
+        "de": "Taupe"
+      },
+      {
+        "hex": "#8E001A",
+        "ru": "карми́нный",
+        "en": "carmine",
+        "de": "Karminrot"
       }
     ]
   },
@@ -3784,34 +6056,66 @@
     ],
     "neighbors": [
       {
-        "hex": "#F2C6C2",
-        "ru": "пу́дровый",
-        "en": "blush",
-        "de": "Zartrosa"
-      },
-      {
-        "hex": "#B5D3AA",
-        "ru": "селадо́н",
-        "en": "celadon",
-        "de": "Seladon"
-      },
-      {
-        "hex": "#C0C5CE",
-        "ru": "серебри́стый",
-        "en": "silver",
-        "de": "Silber"
-      },
-      {
         "hex": "#FFCBA4",
         "ru": "пе́рсиковый",
         "en": "peach",
         "de": "Pfirsichfarben"
       },
       {
-        "hex": "#FBA292",
-        "ru": "лососёвый",
-        "en": "salmon",
-        "de": "Lachsfarben"
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
+        "hex": "#FFF3B0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
+      },
+      {
+        "hex": "#F7F5EC",
+        "ru": "слоно́вая кость",
+        "en": "ivory",
+        "de": "Elfenbein"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#C29B6C",
+        "ru": "рыжева́то-кори́чневый",
+        "en": "tan",
+        "de": "Camel"
+      },
+      {
+        "hex": "#FFF3B0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
+      },
+      {
+        "hex": "#F7F5EC",
+        "ru": "слоно́вая кость",
+        "en": "ivory",
+        "de": "Elfenbein"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#F4A460",
+        "ru": "абрико́совый",
+        "en": "apricot",
+        "de": "Aprikose"
       }
     ]
   },
@@ -3837,34 +6141,66 @@
     ],
     "neighbors": [
       {
-        "hex": "#A69B6A",
-        "ru": "ха́ки",
-        "en": "khaki",
-        "de": "Khaki"
-      },
-      {
         "hex": "#C48B3B",
         "ru": "о́хра",
         "en": "ochre",
         "de": "Ocker"
       },
       {
-        "hex": "#9CAF88",
-        "ru": "шалфе́йный",
-        "en": "sage",
-        "de": "Salbeigrün"
-      },
-      {
-        "hex": "#C08081",
-        "ru": "пы́льная ро́за",
-        "en": "dusty rose",
-        "de": "Altrosa"
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
       },
       {
         "hex": "#F4A460",
         "ru": "абрико́совый",
         "en": "apricot",
         "de": "Aprikose"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#A8891D",
+        "ru": "горчи́чный",
+        "en": "mustard",
+        "de": "Senfgelb"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
+      },
+      {
+        "hex": "#C97500",
+        "ru": "янта́рный",
+        "en": "amber",
+        "de": "Bernsteinfarben"
+      },
+      {
+        "hex": "#FFA01C",
+        "ru": "мандари́новый",
+        "en": "tangerine",
+        "de": "Mandarine"
       }
     ]
   },
@@ -3902,22 +6238,54 @@
         "de": "Kupferfarben"
       },
       {
-        "hex": "#5E6D8C",
-        "ru": "гри́фельно-си́ний",
-        "en": "slate blue",
-        "de": "Schieferblau"
-      },
-      {
-        "hex": "#6B7B2B",
-        "ru": "оли́вковый",
-        "en": "olive",
-        "de": "Olivgrün"
+        "hex": "#6E472B",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
       },
       {
         "hex": "#C86446",
         "ru": "террако́товый",
         "en": "terracotta",
         "de": "Terrakotta"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#808080",
+        "ru": "се́рый",
+        "en": "gray",
+        "de": "Grau"
+      },
+      {
+        "hex": "#A85B28",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
+      },
+      {
+        "hex": "#6E472B",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
+      },
+      {
+        "hex": "#C86446",
+        "ru": "террако́товый",
+        "en": "terracotta",
+        "de": "Terrakotta"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
       }
     ]
   },
@@ -3949,10 +6317,42 @@
         "de": "Kastanienrot"
       },
       {
-        "hex": "#36393F",
-        "ru": "антраци́товый",
-        "en": "charcoal",
-        "de": "Anthrazit"
+        "hex": "#673147",
+        "ru": "сли́вовый",
+        "en": "plum",
+        "de": "Pflaume"
+      },
+      {
+        "hex": "#7A351E",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
+      },
+      {
+        "hex": "#6E472B",
+        "ru": "кори́чневый",
+        "en": "brown",
+        "de": "Braun"
+      },
+      {
+        "hex": "#75002D",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#7A351E",
+        "ru": "кашта́новый",
+        "en": "chestnut",
+        "de": "Kastanienbraun"
+      },
+      {
+        "hex": "#75002D",
+        "ru": "бордо́вый",
+        "en": "burgundy",
+        "de": "Bordeauxrot"
       },
       {
         "hex": "#4A1942",
@@ -3961,16 +6361,16 @@
         "de": "Aubergine"
       },
       {
-        "hex": "#673147",
-        "ru": "сли́вовый",
-        "en": "plum",
-        "de": "Pflaume"
+        "hex": "#36393F",
+        "ru": "антраци́товый",
+        "en": "charcoal",
+        "de": "Anthrazit"
       },
       {
-        "hex": "#75002D",
-        "ru": "бордо́вый",
-        "en": "burgundy",
-        "de": "Bordeauxrot"
+        "hex": "#8E001A",
+        "ru": "карми́нный",
+        "en": "carmine",
+        "de": "Karminrot"
       }
     ]
   },
@@ -3996,6 +6396,12 @@
     ],
     "neighbors": [
       {
+        "hex": "#5E1D15",
+        "ru": "тёмно-бордо́вый",
+        "en": "maroon",
+        "de": "Kastanienrot"
+      },
+      {
         "hex": "#6E472B",
         "ru": "кори́чневый",
         "en": "brown",
@@ -4008,22 +6414,48 @@
         "de": "Karminrot"
       },
       {
-        "hex": "#673147",
-        "ru": "сли́вовый",
-        "en": "plum",
-        "de": "Pflaume"
+        "hex": "#B23A12",
+        "ru": "ржа́вый",
+        "en": "rust",
+        "de": "Rostrot"
       },
       {
-        "hex": "#5E1D15",
-        "ru": "тёмно-бордо́вый",
-        "en": "maroon",
-        "de": "Kastanienrot"
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#A81230",
+        "ru": "вишнёвый",
+        "en": "cherry red",
+        "de": "Kirschrot"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#A85B28",
+        "ru": "ме́дный",
+        "en": "copper",
+        "de": "Kupferfarben"
       },
       {
         "hex": "#75002D",
         "ru": "бордо́вый",
         "en": "burgundy",
         "de": "Bordeauxrot"
+      },
+      {
+        "hex": "#D91616",
+        "ru": "кра́сный",
+        "en": "red",
+        "de": "Rot"
       }
     ]
   },
@@ -4049,23 +6481,37 @@
     ],
     "neighbors": [
       {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      },
+      {
         "hex": "#FFF3B0",
         "ru": "кре́мовый",
         "en": "cream",
         "de": "Creme"
       },
       {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
         "hex": "#FFCBA4",
         "ru": "пе́рсиковый",
         "en": "peach",
         "de": "Pfirsichfarben"
-      },
-      {
-        "hex": "#F2C6C2",
-        "ru": "пу́дровый",
-        "en": "blush",
-        "de": "Zartrosa"
-      },
+      }
+    ],
+    "picker_neighbors": [
       {
         "hex": "#D8C6A8",
         "ru": "бе́жевый",
@@ -4073,10 +6519,28 @@
         "de": "Beige"
       },
       {
-        "hex": "#98E8B5",
-        "ru": "мя́тный",
-        "en": "mint",
-        "de": "Mintgrün"
+        "hex": "#C0C5CE",
+        "ru": "серебри́стый",
+        "en": "silver",
+        "de": "Silber"
+      },
+      {
+        "hex": "#FFF3B0",
+        "ru": "кре́мовый",
+        "en": "cream",
+        "de": "Creme"
+      },
+      {
+        "hex": "#B5D3AA",
+        "ru": "селадо́н",
+        "en": "celadon",
+        "de": "Seladon"
+      },
+      {
+        "hex": "#FFCBA4",
+        "ru": "пе́рсиковый",
+        "en": "peach",
+        "de": "Pfirsichfarben"
       }
     ]
   },
@@ -4120,16 +6584,48 @@
         "de": "Stahlblau"
       },
       {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
         "hex": "#C08081",
         "ru": "пы́льная ро́за",
         "en": "dusty rose",
         "de": "Altrosa"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#8A7262",
+        "ru": "та́уп",
+        "en": "taupe",
+        "de": "Taupe"
       },
       {
-        "hex": "#5CA48E",
-        "ru": "нефри́товый",
-        "en": "jade",
-        "de": "Jadegrün"
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
+      },
+      {
+        "hex": "#4682B4",
+        "ru": "стально́й си́ний",
+        "en": "steel blue",
+        "de": "Stahlblau"
+      },
+      {
+        "hex": "#A69B6A",
+        "ru": "ха́ки",
+        "en": "khaki",
+        "de": "Khaki"
+      },
+      {
+        "hex": "#C08081",
+        "ru": "пы́льная ро́за",
+        "en": "dusty rose",
+        "de": "Altrosa"
       }
     ]
   },
@@ -4155,6 +6651,50 @@
     ],
     "neighbors": [
       {
+        "hex": "#F7F5EC",
+        "ru": "слоно́вая кость",
+        "en": "ivory",
+        "de": "Elfenbein"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      },
+      {
+        "hex": "#9FA8F8",
+        "ru": "барви́нковый",
+        "en": "periwinkle",
+        "de": "Immergrünblau"
+      },
+      {
+        "hex": "#D8C6A8",
+        "ru": "бе́жевый",
+        "en": "beige",
+        "de": "Beige"
+      },
+      {
+        "hex": "#F2C6C2",
+        "ru": "пу́дровый",
+        "en": "blush",
+        "de": "Zartrosa"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#F7F5EC",
+        "ru": "слоно́вая кость",
+        "en": "ivory",
+        "de": "Elfenbein"
+      },
+      {
+        "hex": "#B5A6E8",
+        "ru": "лава́ндовый",
+        "en": "lavender",
+        "de": "Lavendel"
+      },
+      {
         "hex": "#D8C6A8",
         "ru": "бе́жевый",
         "en": "beige",
@@ -4167,22 +6707,10 @@
         "de": "Zartrosa"
       },
       {
-        "hex": "#B5D3AA",
-        "ru": "селадо́н",
-        "en": "celadon",
-        "de": "Seladon"
-      },
-      {
-        "hex": "#C8A2C8",
-        "ru": "сире́невый",
-        "en": "lilac",
-        "de": "Flieder"
-      },
-      {
-        "hex": "#B5A6E8",
-        "ru": "лава́ндовый",
-        "en": "lavender",
-        "de": "Lavendel"
+        "hex": "#6EC6FF",
+        "ru": "голубо́й",
+        "en": "sky blue",
+        "de": "Himmelblau"
       }
     ]
   },
@@ -4208,10 +6736,54 @@
     ],
     "neighbors": [
       {
+        "hex": "#1B2A59",
+        "ru": "тёмно-си́ний",
+        "en": "navy blue",
+        "de": "Marineblau"
+      },
+      {
         "hex": "#4A2C2A",
         "ru": "шокола́дный",
         "en": "chocolate",
         "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#3B2874",
+        "ru": "инди́го",
+        "en": "indigo",
+        "de": "Indigo"
+      },
+      {
+        "hex": "#003B99",
+        "ru": "ко́бальтовый",
+        "en": "cobalt blue",
+        "de": "Kobaltblau"
+      },
+      {
+        "hex": "#1B4D3E",
+        "ru": "хво́йный",
+        "en": "pine green",
+        "de": "Tannengrün"
+      }
+    ],
+    "picker_neighbors": [
+      {
+        "hex": "#1B2A59",
+        "ru": "тёмно-си́ний",
+        "en": "navy blue",
+        "de": "Marineblau"
+      },
+      {
+        "hex": "#4A2C2A",
+        "ru": "шокола́дный",
+        "en": "chocolate",
+        "de": "Schokoladenbraun"
+      },
+      {
+        "hex": "#003B99",
+        "ru": "ко́бальтовый",
+        "en": "cobalt blue",
+        "de": "Kobaltblau"
       },
       {
         "hex": "#1B4D3E",
@@ -4220,22 +6792,10 @@
         "de": "Tannengrün"
       },
       {
-        "hex": "#1B2A59",
-        "ru": "тёмно-си́ний",
-        "en": "navy blue",
-        "de": "Marineblau"
-      },
-      {
-        "hex": "#673147",
-        "ru": "сли́вовый",
-        "en": "plum",
-        "de": "Pflaume"
-      },
-      {
-        "hex": "#4A1942",
-        "ru": "баклажа́новый",
-        "en": "aubergine",
-        "de": "Aubergine"
+        "hex": "#5E6D8C",
+        "ru": "гри́фельно-си́ний",
+        "en": "slate blue",
+        "de": "Schieferblau"
       }
     ]
   }

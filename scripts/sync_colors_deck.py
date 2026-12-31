@@ -157,29 +157,28 @@ CSS = """\
 .ct-swatch-main {
   width: 220px;
   height: 150px;
-  border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
-  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-radius: 10px;
 }
 
 .ct-range {
   display: flex;
-  gap: 8px;
-  align-items: center;
+  gap: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 168px;
+  height: 24px;
 }
 
 .ct-range-chip {
-  width: 44px;
-  height: 20px;
-  border-radius: 6px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+  flex: 1;
+  height: 100%;
 }
 
-.ct-range-chip.is-canonical {
-  width: 56px;
-  height: 24px;
-  border: 2px solid #ffffff;
+.ct-range-marker {
+  font-size: 9px;
+  line-height: 1;
+  color: #e6e8ec !important;
+  margin-top: -8px;
 }
 
 .ct-prompt-word {
@@ -224,9 +223,8 @@ CSS = """\
 .ct-choice-box {
   width: 100%;
   aspect-ratio: 4 / 3;
-  border-radius: 10px;
-  border: 3px solid rgba(255, 255, 255, 0.32);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+  border-radius: 8px;
+  border: 3px solid transparent;
   transition: transform 0.12s ease, border-color 0.12s ease;
 }
 
@@ -235,12 +233,11 @@ CSS = """\
 }
 
 .ct-choice.is-correct .ct-choice-box {
-  border: 4px solid #38d977 !important;
-  box-shadow: 0 0 0 2px #111111, 0 6px 16px rgba(0, 0, 0, 0.35);
+  border: 3px solid #38d977 !important;
 }
 
 .ct-choice.is-wrong .ct-choice-box {
-  border: 4px solid #ff5c5c !important;
+  border: 3px solid #ff5c5c !important;
   opacity: 0.85;
 }
 
@@ -374,7 +371,7 @@ CSS = """\
   font-size: 13.5px;
 }
 
-/* Contrastive neighbors strip on back */
+/* Contrastive neighbors strip on back — borderless + edge-to-edge abutment */
 .ct-neighbors-title {
   font-size: 12px;
   font-weight: 700;
@@ -382,6 +379,34 @@ CSS = """\
   letter-spacing: 0.06em;
   color: #f4f6f8 !important;
   align-self: flex-start;
+}
+
+.ct-abut {
+  display: flex;
+  width: 100%;
+  height: 40px;
+  border-radius: 8px;
+  overflow: hidden;
+  gap: 0;
+}
+
+.ct-abut-seg {
+  flex: 1;
+  height: 100%;
+}
+
+.ct-abut-markers {
+  display: flex;
+  width: 100%;
+  margin-top: -8px;
+}
+
+.ct-abut-mark {
+  flex: 1;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1;
+  color: #ffffff !important;
 }
 
 .ct-neighbors {
@@ -400,13 +425,7 @@ CSS = """\
 
 .ct-nb-chip {
   height: 44px;
-  border-radius: 8px;
-  border: 2px solid rgba(255, 255, 255, 0.3);
-}
-
-.ct-nb-item.is-self .ct-nb-chip {
-  border: 3px solid #ffffff !important;
-  box-shadow: 0 0 0 2px #111111;
+  border-radius: 6px;
 }
 
 .ct-nb-text {
@@ -416,6 +435,11 @@ CSS = """\
   padding: 4px 6px;
   font-size: 11px;
   line-height: 1.3;
+}
+
+.ct-nb-item.is-self .ct-nb-text {
+  background: rgba(17, 17, 17, 0.92) !important;
+  outline: 2px solid #ffffff;
 }
 
 .ct-nb-text b {
@@ -552,6 +576,7 @@ BACK_TPL = string.Template("""\
 $calib_bar
     <div class="ct-swatch-main" style="background-color: {{Hex}};"></div>
     <div id="ct-range-strip" class="ct-range"></div>
+    <div class="ct-range-marker" title="Center chip is canonical">▲</div>
     <span class="ct-hex-code">{{Hex}}</span>
   </div>
 
@@ -583,7 +608,9 @@ $calib_bar
   <div class="ct-meta">{{#Anchor}}<div><b>Anchor:</b> {{Anchor}}</div>{{/Anchor}}{{#Nuance}}<div class="ct-nuance"><b>Nuance:</b> {{Nuance}}</div>{{/Nuance}}</div>
 
   <div class="ct-stage">
-    <div class="ct-neighbors-title">Closest Neighbors (Compare Boundaries)</div>
+    <div class="ct-neighbors-title">Closest Neighbors (Edge-to-Edge &amp; Labeled)</div>
+    <div id="ct-abut-strip" class="ct-abut"></div>
+    <div id="ct-abut-markers" class="ct-abut-markers"></div>
     <div id="ct-neighbors-grid" class="ct-neighbors"></div>
   </div>
 
@@ -600,11 +627,12 @@ $calib_bar
 (() => {
   const meta = document.getElementById("ct-back-meta");
   const rangeEl = document.getElementById("ct-range-strip");
+  const abutEl = document.getElementById("ct-abut-strip");
+  const abutMarksEl = document.getElementById("ct-abut-markers");
   const nbGrid = document.getElementById("ct-neighbors-grid");
   const rawNb = document.getElementById("ct-back-neighbors");
   if (!meta) return;
 
-  const canonicalHex = (meta.dataset.hex || "").trim().toUpperCase();
   const primaryLang = meta.dataset.lang || "en";
   const otherLangs = ["ru", "en", "de"].filter((k) => k !== primaryLang);
 
@@ -616,7 +644,7 @@ $calib_bar
     rangeEl.innerHTML = "";
     hexes.forEach((h) => {
       const chip = document.createElement("div");
-      chip.className = "ct-range-chip" + (h.toUpperCase() === canonicalHex ? " is-canonical" : "");
+      chip.className = "ct-range-chip";
       chip.style.backgroundColor = h;
       chip.title = h;
       rangeEl.appendChild(chip);
@@ -640,6 +668,22 @@ $calib_bar
       },
       ...neighbors.slice(0, 5).map((n) => ({ ...n, isSelf: false })),
     ];
+    if (abutEl && abutMarksEl) {
+      abutEl.innerHTML = "";
+      abutMarksEl.innerHTML = "";
+      all.forEach((item) => {
+        const seg = document.createElement("div");
+        seg.className = "ct-abut-seg";
+        seg.style.backgroundColor = item.hex;
+        seg.title = (item[primaryLang] || "") + " (" + item.hex + ")";
+        abutEl.appendChild(seg);
+
+        const mk = document.createElement("div");
+        mk.className = "ct-abut-mark";
+        mk.textContent = item.isSelf ? "▲" : "";
+        abutMarksEl.appendChild(mk);
+      });
+    }
     nbGrid.innerHTML = "";
     all.forEach((item) => {
       const card = document.createElement("div");

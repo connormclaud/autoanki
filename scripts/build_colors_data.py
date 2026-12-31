@@ -17,7 +17,7 @@ SHADES: list[dict[str, Any]] = [
     # ==================== RED (10) ====================
     {
         "key": "red",
-        "hex": "#E61919",
+        "hex": "#D91616",
         "hue_family": "Red",
         "tier": 1,
         "ru": "кра́сный",
@@ -65,7 +65,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "vermilion",
-        "hex": "#E34234",
+        "hex": "#F05822",
         "hue_family": "Red",
         "tier": 2,
         "ru": "ки́новарь",
@@ -81,7 +81,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "carmine",
-        "hex": "#960018",
+        "hex": "#8E001A",
         "hue_family": "Red",
         "tier": 2,
         "ru": "карми́нный",
@@ -97,7 +97,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "burgundy",
-        "hex": "#800020",
+        "hex": "#75002D",
         "hue_family": "Red",
         "tier": 1,
         "ru": "бордо́вый",
@@ -113,7 +113,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "maroon",
-        "hex": "#6B1D1D",
+        "hex": "#5E1D15",
         "hue_family": "Red",
         "tier": 2,
         "ru": "тёмно-бордо́вый",
@@ -129,7 +129,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "cherry",
-        "hex": "#A21433",
+        "hex": "#A81230",
         "hue_family": "Red",
         "tier": 2,
         "ru": "вишнёвый",
@@ -145,7 +145,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "coral",
-        "hex": "#FF7868",
+        "hex": "#FF7568",
         "hue_family": "Red",
         "tier": 1,
         "ru": "кора́лловый",
@@ -161,7 +161,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "terracotta",
-        "hex": "#C85A32",
+        "hex": "#C86446",
         "hue_family": "Red",
         "tier": 2,
         "ru": "террако́товый",
@@ -210,7 +210,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "salmon",
-        "hex": "#FA9686",
+        "hex": "#FBA292",
         "hue_family": "Pink",
         "tier": 2,
         "ru": "лососёвый",
@@ -258,7 +258,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "magenta",
-        "hex": "#C81D77",
+        "hex": "#D60082",
         "hue_family": "Pink",
         "tier": 2,
         "ru": "мадже́нта",
@@ -290,7 +290,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "raspberry",
-        "hex": "#B8295C",
+        "hex": "#C72C68",
         "hue_family": "Pink",
         "tier": 2,
         "ru": "я́годно-ро́зовый",
@@ -323,7 +323,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "tangerine",
-        "hex": "#FF9505",
+        "hex": "#FFA01C",
         "hue_family": "Orange",
         "tier": 2,
         "ru": "мандари́новый",
@@ -339,7 +339,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "amber",
-        "hex": "#E68A00",
+        "hex": "#C97500",
         "hue_family": "Orange",
         "tier": 2,
         "ru": "янта́рный",
@@ -387,7 +387,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "rust",
-        "hex": "#A4421A",
+        "hex": "#B23A12",
         "hue_family": "Orange",
         "tier": 2,
         "ru": "ржа́вый",
@@ -403,7 +403,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "copper",
-        "hex": "#B86234",
+        "hex": "#A85B28",
         "hue_family": "Orange",
         "tier": 2,
         "ru": "ме́дный",
@@ -420,7 +420,7 @@ SHADES: list[dict[str, Any]] = [
     # ==================== YELLOW (8) ====================
     {
         "key": "yellow",
-        "hex": "#FFD600",
+        "hex": "#FFD200",
         "hue_family": "Yellow",
         "tier": 1,
         "ru": "жёлтый",
@@ -436,7 +436,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "lemon",
-        "hex": "#FFF44F",
+        "hex": "#F7F556",
         "hue_family": "Yellow",
         "tier": 2,
         "ru": "лимо́нный",
@@ -452,7 +452,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "gold",
-        "hex": "#E8BE2E",
+        "hex": "#DFAF1A",
         "hue_family": "Yellow",
         "tier": 1,
         "ru": "золото́й",
@@ -516,7 +516,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "cream",
-        "hex": "#FFFDD0",
+        "hex": "#FFF3B0",
         "hue_family": "Yellow",
         "tier": 2,
         "ru": "кре́мовый",
@@ -549,7 +549,7 @@ SHADES: list[dict[str, Any]] = [
     # ==================== GREEN (12) ====================
     {
         "key": "green",
-        "hex": "#2E9E44",
+        "hex": "#38A832",
         "hue_family": "Green",
         "tier": 1,
         "ru": "зелёный",
@@ -581,7 +581,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "emerald",
-        "hex": "#00A86B",
+        "hex": "#009B72",
         "hue_family": "Green",
         "tier": 1,
         "ru": "изумру́дный",
@@ -709,7 +709,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "jade",
-        "hex": "#4E9A84",
+        "hex": "#5CA48E",
         "hue_family": "Green",
         "tier": 2,
         "ru": "нефри́товый",
@@ -839,7 +839,7 @@ SHADES: list[dict[str, Any]] = [
     # ==================== BLUE (11) ====================
     {
         "key": "blue",
-        "hex": "#1D56D8",
+        "hex": "#1854D6",
         "hue_family": "Blue",
         "tier": 1,
         "ru": "си́ний",
@@ -887,7 +887,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "royal-blue",
-        "hex": "#4169E1",
+        "hex": "#4A6FF0",
         "hue_family": "Blue",
         "tier": 2,
         "ru": "короле́вский си́ний",
@@ -1016,7 +1016,7 @@ SHADES: list[dict[str, Any]] = [
     # ==================== PURPLE (8) ====================
     {
         "key": "purple",
-        "hex": "#7E22CE",
+        "hex": "#8424D6",
         "hue_family": "Purple",
         "tier": 1,
         "ru": "фиоле́товый",
@@ -1032,7 +1032,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "violet",
-        "hex": "#5B21B6",
+        "hex": "#521CB0",
         "hue_family": "Purple",
         "tier": 2,
         "ru": "тёмно-фиоле́товый",
@@ -1145,7 +1145,7 @@ SHADES: list[dict[str, Any]] = [
     # ==================== BROWN & NEUTRAL (10) ====================
     {
         "key": "brown",
-        "hex": "#7B4B2A",
+        "hex": "#6E472B",
         "hue_family": "Brown & Neutral",
         "tier": 1,
         "ru": "кори́чневый",
@@ -1225,7 +1225,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "chestnut",
-        "hex": "#8D4024",
+        "hex": "#7A351E",
         "hue_family": "Brown & Neutral",
         "tier": 2,
         "ru": "кашта́новый",
@@ -1241,7 +1241,7 @@ SHADES: list[dict[str, Any]] = [
     },
     {
         "key": "ivory",
-        "hex": "#F8F4E3",
+        "hex": "#F7F5EC",
         "hue_family": "Brown & Neutral",
         "tier": 1,
         "ru": "слоно́вая кость",
